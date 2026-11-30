@@ -83054,9 +83054,9 @@
       "name": "ECosCentric",
       "slug": "ecoscentric",
       "domain": "ecoscentric.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://ecoscentric.com/security.shtml",
+      "final_url": "https://ecoscentric.com/security.shtml",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
@@ -83064,13 +83064,20 @@
       "summary": "No public trust center found on the usual paths.",
       "list": "wikipedia-free-software-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://ecoscentric.com/security.shtml"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
-      }
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "longevity": 10
+        }
+      },
+      "founded_year": 2002,
+      "founded_source": "https://ecoscentric.com/company/about.shtml"
     },
     {
       "rank": 2770,
@@ -143578,10 +143585,14 @@
       "links": {},
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
+        "score": 10,
         "tier": "silent",
-        "factors": {}
-      }
+        "factors": {
+          "longevity": 10
+        }
+      },
+      "founded_year": 1994,
+      "founded_source": "https://www.earthlink.net/about-us/our-network"
     },
     {
       "rank": 5063,
@@ -173287,13 +173298,32 @@
       "source": "https://cloudsecurityalliance.org/star/registry/ebsco-information-services",
       "summary": "No public trust center found on the usual paths.",
       "list": "csa-star-registry",
-      "certs": [],
-      "links": {},
-      "subprocessors": [],
+      "certs": [
+        "EU-US DPF"
+      ],
+      "links": {
+        "subprocessors": "https://legal.ebsco.com/sub-processors/ebsco-research-platforms"
+      },
+      "subprocessors": [
+        "aws",
+        "amplitude",
+        "maxmind",
+        "onetrust",
+        "osano",
+        "navisite",
+        "snowflake",
+        "jisc-commercial",
+        "infosys",
+        "epam",
+        "nisc-export-services-pvt-nes"
+      ],
       "disclosure": {
-        "score": 0,
+        "score": 12,
         "tier": "silent",
-        "factors": {}
+        "factors": {
+          "marks": 4,
+          "subprocessors": 8
+        }
       }
     },
     {
