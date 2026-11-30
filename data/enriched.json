@@ -49144,9 +49144,9 @@
       "name": "Docker, Inc.",
       "slug": "docker-inc",
       "domain": "docker.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.docker.com/trust/",
+      "final_url": "https://www.docker.com/trust/",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
@@ -49154,12 +49154,16 @@
       "summary": "No public trust center found on the usual paths.",
       "list": "wikipedia-software-us",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.docker.com/trust/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
