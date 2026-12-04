@@ -1,18 +1,15 @@
 {
-  "generated_at": "2026-12-02T22:34:34Z",
+  "generated_at": "2026-12-04T17:38:12Z",
   "rule": "Paced Completeness-0 reaudit. Completeness is the sum of five 0/10/20 file rules, not disclosure.score. Domain required. Never-reaudited first, then oldest ledger date. HTTP only. Soft-404 / login / homepage bounce = miss. 403 / empty JS shell / Cloudflare = soft-retry. Portal hosts stay URL-only.",
   "last_batch": [
-    "efi-technology",
-    "eid-s-a",
-    "elavon",
-    "elecraft"
+    "edison-international"
   ],
   "summary": {
-    "batch": 4,
-    "fileable": 4,
-    "soft_retry": 2,
+    "batch": 1,
+    "fileable": 1,
+    "soft_retry": 0,
     "still_0": 0,
-    "filled": 4
+    "filled": 1
   },
   "entries": {
     "beetexting": {
@@ -533327,6 +533324,37 @@
           "quote": "Founded in 1998, Elecraft offers full-featured transceivers and accessories both as factory-assembled and easy-to-build kits."
         }
       }
+    },
+    "edison-international": {
+      "slug": "edison-international",
+      "name": "Edison International",
+      "domain": "edison.com",
+      "date": "2026-12-04",
+      "probed": [
+        {
+          "url": "https://www.edison.com/innovation/cybersecurity",
+          "final": "https://www.edison.com/innovation/cybersecurity",
+          "status": 200,
+          "kind": "security",
+          "class": "200 first-party HTML"
+        }
+      ],
+      "could_fill": [
+        "page"
+      ],
+      "refusal": "",
+      "soft_retry": false,
+      "fileable": true,
+      "hit": {
+        "page": {
+          "url": "https://www.edison.com/innovation/cybersecurity",
+          "kind": "security"
+        }
+      },
+      "filed": true,
+      "filed_keys": [
+        "page"
+      ]
     }
   }
 }

@@ -32845,9 +32845,9 @@
       "name": "Edison International",
       "slug": "edison-international",
       "domain": "edison.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.edison.com/innovation/cybersecurity",
+      "final_url": "https://www.edison.com/innovation/cybersecurity",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
@@ -32855,12 +32855,16 @@
       "summary": "No public trust center found on the usual paths.",
       "list": "wikipedia-sp500-software",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.edison.com/innovation/cybersecurity"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {

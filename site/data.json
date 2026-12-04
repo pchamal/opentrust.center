@@ -255122,9 +255122,9 @@
       "name": "Edison International",
       "slug": "edison-international",
       "domain": "edison.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.edison.com/innovation/cybersecurity",
+      "final_url": "https://www.edison.com/innovation/cybersecurity",
       "list": "wikipedia-sp500-software",
       "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
       "source_url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
@@ -255132,12 +255132,16 @@
       "probed_at": "2026-10-28T15:54:21Z",
       "certs": [],
       "attestations": [],
-      "summary": "",
+      "summary": "Official page on file. No marks extracted from the public HTML.",
       "founded_year": null,
       "founded_source": null,
       "instruments": {
         "trust": null,
-        "security": null,
+        "security": {
+          "url": "https://www.edison.com/innovation/cybersecurity",
+          "host": "edison.com",
+          "seen": "2026-10-28"
+        },
         "privacy": null,
         "dpa": null,
         "subprocessors": null,
@@ -255146,10 +255150,10 @@
       },
       "processors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
+        "score": 20,
+        "tier": "thin",
         "factors": {
-          "page": 0,
+          "page": 20,
           "marks": 0,
           "dpa": 0,
           "processors": 0,
@@ -255159,16 +255163,16 @@
           "years": 0
         }
       },
-      "tier": "silent",
+      "tier": "thin",
       "file": {
-        "page": 0,
-        "marks": 0,
+        "page": 20,
+        "marks": 10,
         "dpa": 0,
         "subprocessors": 0,
         "years": 0
       },
       "_crawl": {
-        "vendor": null,
+        "vendor": "unknown",
         "title": "",
         "http_status": null
       },
@@ -478108,7 +478112,7 @@
       "list_rank": 5486
     }
   ],
-  "found": 1375,
+  "found": 1376,
   "total": 6895,
   "coverage": {
     "companies": 6895,
@@ -478138,8 +478142,8 @@
       "subprocessors": 611
     },
     "tiers": {
-      "silent": 5530,
-      "thin": 568,
+      "silent": 5529,
+      "thin": 569,
       "on-file": 549,
       "substantial": 181,
       "complete": 67
