@@ -32895,9 +32895,9 @@
       "name": "Emerson Electric",
       "slug": "emerson-electric",
       "domain": "emerson.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.emerson.com/en/corporate/trust-center",
+      "final_url": "https://www.emerson.com/en/corporate/trust-center",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
@@ -32905,12 +32905,16 @@
       "summary": "No public trust center found on the usual paths.",
       "list": "wikipedia-sp500-software",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.emerson.com/en/corporate/trust-center"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -149181,10 +149185,14 @@
       "links": {},
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
+        "score": 10,
         "tier": "silent",
-        "factors": {}
-      }
+        "factors": {
+          "longevity": 10
+        }
+      },
+      "founded_year": 1987,
+      "founded_source": "https://www.ecs.com.tw/en"
     },
     {
       "rank": 5298,
@@ -168041,9 +168049,9 @@
       "name": "Elekta",
       "slug": "elekta",
       "domain": "elekta.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.elekta.com/company/digital-product-security/",
+      "final_url": "https://www.elekta.com/company/digital-product-security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
@@ -168051,12 +168059,16 @@
       "summary": "No public trust center found on the usual paths.",
       "list": "wikipedia-technology-companies-of-sweden",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.elekta.com/company/digital-product-security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -181658,22 +181670,29 @@
       "name": "Embratel",
       "slug": "embratel",
       "domain": "embratel.com.br",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.embratel.com.br/embratel/certificacoes",
+      "final_url": "https://www.embratel.com.br/embratel/certificacoes",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Telecommunications_companies_of_Brazil",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 9001.",
       "list": "wikipedia-telecommunications-companies-of-brazil",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 9001"
+      ],
+      "links": {
+        "trust": "https://www.embratel.com.br/embratel/certificacoes"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 24,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 4
+        }
       }
     },
     {

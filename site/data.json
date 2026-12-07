@@ -257744,9 +257744,9 @@
       "name": "Elekta",
       "slug": "elekta",
       "domain": "elekta.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.elekta.com/company/digital-product-security/",
+      "final_url": "https://www.elekta.com/company/digital-product-security/",
       "list": "wikipedia-technology-companies-of-sweden",
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_of_Sweden",
       "source_url": "https://en.wikipedia.org/wiki/Category:Technology_companies_of_Sweden",
@@ -257754,12 +257754,16 @@
       "probed_at": "2026-10-28T15:54:21Z",
       "certs": [],
       "attestations": [],
-      "summary": "",
+      "summary": "Official page on file. No marks extracted from the public HTML.",
       "founded_year": null,
       "founded_source": null,
       "instruments": {
         "trust": null,
-        "security": null,
+        "security": {
+          "url": "https://www.elekta.com/company/digital-product-security/",
+          "host": "elekta.com",
+          "seen": "2026-10-28"
+        },
         "privacy": null,
         "dpa": null,
         "subprocessors": null,
@@ -257768,10 +257772,10 @@
       },
       "processors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
+        "score": 20,
+        "tier": "thin",
         "factors": {
-          "page": 0,
+          "page": 20,
           "marks": 0,
           "dpa": 0,
           "processors": 0,
@@ -257781,16 +257785,16 @@
           "years": 0
         }
       },
-      "tier": "silent",
+      "tier": "thin",
       "file": {
-        "page": 0,
-        "marks": 0,
+        "page": 20,
+        "marks": 10,
         "dpa": 0,
         "subprocessors": 0,
         "years": 0
       },
       "_crawl": {
-        "vendor": null,
+        "vendor": "unknown",
         "title": "",
         "http_status": null
       },
@@ -258334,8 +258338,8 @@
       "certs": [],
       "attestations": [],
       "summary": "",
-      "founded_year": null,
-      "founded_source": null,
+      "founded_year": 1987,
+      "founded_source": "https://www.ecs.com.tw/en",
       "instruments": {
         "trust": null,
         "security": null,
@@ -258347,7 +258351,7 @@
       },
       "processors": [],
       "disclosure": {
-        "score": 0,
+        "score": 10,
         "tier": "silent",
         "factors": {
           "page": 0,
@@ -258357,7 +258361,7 @@
           "status": 0,
           "bounty": 0,
           "privacy": 0,
-          "years": 0
+          "years": 10
         }
       },
       "tier": "silent",
@@ -258366,7 +258370,7 @@
         "marks": 0,
         "dpa": 0,
         "subprocessors": 0,
-        "years": 0
+        "years": 20
       },
       "_crawl": {
         "vendor": null,
@@ -259064,21 +259068,33 @@
       "name": "Embratel",
       "slug": "embratel",
       "domain": "embratel.com.br",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.embratel.com.br/embratel/certificacoes",
+      "final_url": "https://www.embratel.com.br/embratel/certificacoes",
       "list": "wikipedia-telecommunications-companies-of-brazil",
       "source": "https://en.wikipedia.org/wiki/Category:Telecommunications_companies_of_Brazil",
       "source_url": "https://en.wikipedia.org/wiki/Category:Telecommunications_companies_of_Brazil",
       "probed": 13,
       "probed_at": "2026-10-28T15:54:21Z",
-      "certs": [],
-      "attestations": [],
-      "summary": "",
+      "certs": [
+        "ISO 9001"
+      ],
+      "attestations": [
+        {
+          "id": "iso-9001",
+          "name": "ISO 9001",
+          "weight": 4
+        }
+      ],
+      "summary": "Official page on file. Marks cited from public HTML: ISO 9001.",
       "founded_year": null,
       "founded_source": null,
       "instruments": {
-        "trust": null,
+        "trust": {
+          "url": "https://www.embratel.com.br/embratel/certificacoes",
+          "host": "embratel.com.br",
+          "seen": "2026-10-28"
+        },
         "security": null,
         "privacy": null,
         "dpa": null,
@@ -259088,11 +259104,11 @@
       },
       "processors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
+        "score": 24,
+        "tier": "thin",
         "factors": {
-          "page": 0,
-          "marks": 0,
+          "page": 20,
+          "marks": 4,
           "dpa": 0,
           "processors": 0,
           "status": 0,
@@ -259101,16 +259117,16 @@
           "years": 0
         }
       },
-      "tier": "silent",
+      "tier": "thin",
       "file": {
-        "page": 0,
-        "marks": 0,
+        "page": 20,
+        "marks": 20,
         "dpa": 0,
         "subprocessors": 0,
         "years": 0
       },
       "_crawl": {
-        "vendor": null,
+        "vendor": "unknown",
         "title": "",
         "http_status": null
       },
@@ -259292,9 +259308,9 @@
       "name": "Emerson Electric",
       "slug": "emerson-electric",
       "domain": "emerson.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.emerson.com/en/corporate/trust-center",
+      "final_url": "https://www.emerson.com/en/corporate/trust-center",
       "list": "wikipedia-sp500-software",
       "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
       "source_url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
@@ -259302,11 +259318,15 @@
       "probed_at": "2026-10-28T15:54:21Z",
       "certs": [],
       "attestations": [],
-      "summary": "",
+      "summary": "Official page on file. No marks extracted from the public HTML.",
       "founded_year": null,
       "founded_source": null,
       "instruments": {
-        "trust": null,
+        "trust": {
+          "url": "https://www.emerson.com/en/corporate/trust-center",
+          "host": "emerson.com",
+          "seen": "2026-10-28"
+        },
         "security": null,
         "privacy": null,
         "dpa": null,
@@ -259316,10 +259336,10 @@
       },
       "processors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
+        "score": 20,
+        "tier": "thin",
         "factors": {
-          "page": 0,
+          "page": 20,
           "marks": 0,
           "dpa": 0,
           "processors": 0,
@@ -259329,16 +259349,16 @@
           "years": 0
         }
       },
-      "tier": "silent",
+      "tier": "thin",
       "file": {
-        "page": 0,
-        "marks": 0,
+        "page": 20,
+        "marks": 10,
         "dpa": 0,
         "subprocessors": 0,
         "years": 0
       },
       "_crawl": {
-        "vendor": null,
+        "vendor": "unknown",
         "title": "",
         "http_status": null
       },
@@ -478112,12 +478132,12 @@
       "list_rank": 5486
     }
   ],
-  "found": 1376,
+  "found": 1379,
   "total": 6895,
   "coverage": {
     "companies": 6895,
-    "years": 897,
-    "certs_companies": 930,
+    "years": 898,
+    "certs_companies": 931,
     "edges": 4072,
     "top_processors": [
       {
@@ -478142,8 +478162,8 @@
       "subprocessors": 611
     },
     "tiers": {
-      "silent": 5529,
-      "thin": 569,
+      "silent": 5526,
+      "thin": 572,
       "on-file": 549,
       "substantial": 181,
       "complete": 67
