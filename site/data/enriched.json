@@ -56497,10 +56497,14 @@
       "links": {},
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
+        "score": 10,
         "tier": "silent",
-        "factors": {}
-      }
+        "factors": {
+          "longevity": 10
+        }
+      },
+      "founded_year": 2001,
+      "founded_source": "https://www.endace.com/about-us"
     },
     {
       "rank": 1706,
@@ -93205,9 +93209,9 @@
       "name": "Ensygnia",
       "slug": "ensygnia",
       "domain": "ensygnia.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.ensygnia.com/security",
+      "final_url": "https://www.ensygnia.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
@@ -93215,12 +93219,16 @@
       "summary": "No public trust center found on the usual paths.",
       "list": "wikipedia-financial-technology-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.ensygnia.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -165814,22 +165822,30 @@
       "name": "Endress+Hauser",
       "slug": "endressplushauser",
       "domain": "endress.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.endress.com/en/endress-hauser-group/capabilities-efficient-safe-operations/cybersecurity",
+      "final_url": "https://www.endress.com/en/endress-hauser-group/capabilities-efficient-safe-operations/cybersecurity",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_of_Switzerland",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001, ISO 27017.",
       "list": "wikipedia-tech-switzerland",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001",
+        "ISO 27017"
+      ],
+      "links": {
+        "security": "https://www.endress.com/en/endress-hauser-group/capabilities-efficient-safe-operations/cybersecurity"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 34,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 14
+        }
       }
     },
     {
