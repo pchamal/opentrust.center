@@ -67630,9 +67630,9 @@
       "name": "Empolis",
       "slug": "empolis",
       "domain": "empolis.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://empolis.com/de/trustcenter",
+      "final_url": "https://empolis.com/de/trustcenter",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
@@ -67640,12 +67640,16 @@
       "summary": "No public trust center found on the usual paths.",
       "list": "wikipedia-software-companies-germany",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://empolis.com/de/trustcenter"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -131457,9 +131461,9 @@
       "name": "Emplifi",
       "slug": "emplifi",
       "domain": "emplifi.io",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://emplifi.io/legal/security/",
+      "final_url": "https://emplifi.io/legal/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 10,
@@ -131467,12 +131471,16 @@
       "summary": "No public trust center found on the usual paths.",
       "list": "wikipedia-software-nyc",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://emplifi.io/legal/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "official_url": "https://www.emplifi.io/"
     },
@@ -165536,9 +165544,9 @@
       "name": "Encoding.com, Inc",
       "slug": "encoding-com",
       "domain": "encoding.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.encoding.com/security",
+      "final_url": "https://www.encoding.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
@@ -165546,12 +165554,16 @@
       "summary": "No public trust center found on the usual paths.",
       "list": "named-processor-gap",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.encoding.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
