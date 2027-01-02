@@ -584,12 +584,21 @@ def main() -> int:
     check("CCPA" not in (by_pub["nagarro"].get("certs") or []), "nagarro privacy CCPA is not a hold")
     check("EU-US DPF" not in (by_pub["nagarro"].get("certs") or []), "nagarro internal privacy framework is not DPF")
     for slug in (
-        "abbott-laboratories", "aflac", "centene", "4dmedical-limited",
+        "abbott-laboratories", "aflac", "4dmedical-limited",
         "elevance-health", "fannie-mae", "hca-healthcare", "humana", "rtx",
     ):
         pub = by_pub[slug]
         check(not (pub.get("certs") or []), f"{slug} HIPAA notice is not a filed mark")
         check((pub.get("file") or {}).get("marks") in (0, 10, False, None), f"{slug} marks glyph stays open")
+    pub_centene = by_pub["centene"]
+    check(pub_centene.get("found") is True, "centene Official page is on file")
+    check(
+        pub_centene.get("trust_url")
+        == "https://www.centene.com/why-were-different/corporate-sustainability/business-accountability/data-privacy-security.html",
+        "centene Official page is the data privacy and security note",
+    )
+    check((pub_centene.get("certs") or []) == ["ISO 27001"], f"centene marks {pub_centene.get('certs')}")
+    check("HIPAA" not in (pub_centene.get("certs") or []), "centene HIPAA notice is not a filed mark")
     check("EU-US DPF" in (by_pub["braze"].get("certs") or []), "braze prior DPF stays")
     check("EU-US DPF" in (by_pub["cboe-global-markets"].get("certs") or []), "cboe prior DPF stays")
     check("EU-US DPF" in (by_pub["first-solar"].get("certs") or []), "first-solar prior DPF stays")
