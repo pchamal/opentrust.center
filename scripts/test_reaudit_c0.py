@@ -4192,15 +4192,23 @@ def test_live_ledger_when_present() -> None:
     check(not pub_apptio.get("founded_year"), "apptio year stays open")
     check(not ((pub_apptio.get("instruments") or {}).get("dpa") or {}).get("url"), "apptio DPA stays open")
 
-    for slug in ("applovin", "appota-corporation", "aprimo"):
+    for slug in ("appota-corporation", "aprimo"):
         check(completeness(by_pub[slug]) == 0, f"{slug} Completeness stays 0")
         check(by_pub[slug].get("found") is False, f"{slug} Official page stays open")
         check(not (by_pub[slug].get("certs") or []), f"{slug} marks stay open")
         check(not by_pub[slug].get("founded_year"), f"{slug} year stays open")
         check(not ((by_pub[slug].get("instruments") or {}).get("dpa") or {}).get("url"), f"{slug} DPA stays open")
 
+    pub_applovin = by_pub["applovin"]
+    check(pub_applovin.get("found") is True, "applovin Official page is on file")
+    check(
+        pub_applovin.get("trust_url") == "https://trust.applovin.com",
+        "applovin Official page is the trust host",
+    )
+    check(not (pub_applovin.get("certs") or []), "applovin marks stay open")
+
     for slug in batch_1030_pm:
-        if slug in shipped_1030_pm:
+        if slug in shipped_1030_pm or slug == "applovin":
             continue
         check(completeness(by_pub[slug]) == 0, f"{slug} Completeness stays 0")
         check(by_pub[slug].get("found") is False, f"{slug} Official page stays open")
@@ -4448,7 +4456,6 @@ def test_live_ledger_when_present() -> None:
         "asrock",
         "astound-broadband",
         "asure-software",
-        "asustor",
     ):
         check(completeness(by_pub[slug]) == 0, f"{slug} Completeness stays 0")
         check(by_pub[slug].get("found") is False, f"{slug} Official page stays open")
@@ -4456,8 +4463,17 @@ def test_live_ledger_when_present() -> None:
         check(not by_pub[slug].get("founded_year"), f"{slug} year stays open")
         check(not ((by_pub[slug].get("instruments") or {}).get("dpa") or {}).get("url"), f"{slug} DPA stays open")
 
+    pub_asustor = by_pub["asustor"]
+    check(pub_asustor.get("found") is True, "asustor Official page is on file")
+    check(
+        pub_asustor.get("trust_url")
+        == "https://investor.asustor.com/%e5%85%ac%e5%8f%b8%e6%b2%bb%e7%90%86/%e8%b3%87%e8%a8%8a%e5%ae%89%e5%85%a8/",
+        "asustor Official page is the investor security note",
+    )
+    check("ISO 27001" in (pub_asustor.get("certs") or []), "asustor ISO 27001 is on file")
+
     for slug in batch_1103_am:
-        if slug in shipped_1103:
+        if slug in shipped_1103 or slug == "asustor":
             continue
         check(completeness(by_pub[slug]) == 0, f"{slug} Completeness stays 0")
         check(by_pub[slug].get("found") is False, f"{slug} Official page stays open")
