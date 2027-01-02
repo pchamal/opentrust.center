@@ -15447,26 +15447,40 @@
       "name": "F5",
       "slug": "f5",
       "domain": "f5.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.f5.com/company/trust-center/compliance",
+      "final_url": "https://www.f5.com/company/trust-center/compliance",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://www.crn.com/news/security/2025/the-2025-security-100",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001, ISO 27017, ISO 27018, HIPAA, PCI DSS, TISAX.",
       "list": "crn-security-100-2025",
-      "certs": [],
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "ISO 27017",
+        "ISO 27018",
+        "HIPAA",
+        "PCI DSS",
+        "TISAX"
+      ],
       "links": {
         "security_txt": "https://www.f5.com/.well-known/security.txt",
         "security": "https://my.f5.com/manage/s/article/K4602#proc1",
-        "privacy": "https://www.f5.com/company/policies/privacy-notice"
+        "privacy": "https://www.f5.com/company/policies/privacy-notice",
+        "trust": "https://www.f5.com/company/trust-center/compliance"
       },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 72,
+        "tier": "substantial",
+        "factors": {
+          "portal": 20,
+          "marks": 40,
+          "disclosure": 6,
+          "privacy": 6
+        }
       },
       "fedramp": {
         "levels": [
@@ -17544,22 +17558,26 @@
       "name": "AppFolio",
       "slug": "appfolio",
       "domain": "appfolioinc.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.appfolio.com/trust",
+      "final_url": "https://www.appfolio.com/trust",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://cloudindex.bvp.com/companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "bessemer-emcloud",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.appfolio.com/trust"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -20824,24 +20842,29 @@
       "name": "LiveChat",
       "slug": "livechat",
       "domain": "livechat.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.livechat.com/legal/security/",
+      "final_url": "https://www.livechat.com/legal/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://companiesmarketcap.com/software/largest-software-companies-by-market-cap/",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "companiesmarketcap-software",
       "certs": [],
       "links": {
-        "status": "https://status.livechat.com"
+        "status": "https://status.livechat.com",
+        "security": "https://www.livechat.com/legal/security/"
       },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 27,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "status": 6,
+          "longevity": 1
+        }
       },
       "founded_year": 2023,
       "founded_source": "https://www.livechat.com/"
@@ -24501,24 +24524,28 @@
       "name": "Xunlei",
       "slug": "xunlei",
       "domain": "xunlei.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://security.xunlei.com",
+      "final_url": "https://security.xunlei.com",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://companiesmarketcap.com/software/largest-software-companies-by-market-cap/",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "companiesmarketcap-software",
       "certs": [],
       "links": {
-        "privacy": "https://www.xunlei.com/privacy-policy"
+        "privacy": "https://www.xunlei.com/privacy-policy",
+        "security": "https://security.xunlei.com"
       },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 26,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "privacy": 6
+        }
       }
     },
     {
@@ -25703,22 +25730,26 @@
       "name": "General Motors",
       "slug": "general-motors",
       "domain": "gm.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.gm.com/cybersecurity",
+      "final_url": "https://www.gm.com/cybersecurity",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/List_of_largest_companies_in_the_United_States_by_revenue",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-fortune-500",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.gm.com/cybersecurity"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -26533,22 +26564,26 @@
       "name": "Prudential Financial",
       "slug": "prudential-financial",
       "domain": "prudential.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.prudential.com/links/about/data-security-statement",
+      "final_url": "https://www.prudential.com/links/about/data-security-statement",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/List_of_largest_companies_in_the_United_States_by_revenue",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-fortune-500",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.prudential.com/links/about/data-security-statement"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -36994,22 +37029,31 @@
       "name": "ThreatLocker",
       "slug": "threatlocker",
       "domain": "threatlocker.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://threatlocker.kb.help/threatlocker-security-and-privacy/",
+      "final_url": "https://threatlocker.kb.help/threatlocker-security-and-privacy/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://www.crn.com/news/security/2025/the-2025-security-100",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001, HIPAA.",
       "list": "crn-security-100-2025",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "HIPAA"
+      ],
+      "links": {
+        "security": "https://threatlocker.kb.help/threatlocker-security-and-privacy/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 46,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 26
+        }
       }
     },
     {
@@ -39456,22 +39500,26 @@
       "name": "Starbucks",
       "slug": "starbucks",
       "domain": "starbucks.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.starbucks.com.cn/en/help/legal/information-security-at-starbucks/",
+      "final_url": "https://www.starbucks.com.cn/en/help/legal/information-security-at-starbucks/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-sp500-software",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.starbucks.com.cn/en/help/legal/information-security-at-starbucks/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -39801,22 +39849,26 @@
       "name": "Verizon",
       "slug": "verizon",
       "domain": "verizon.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.verizon.com/about/privacy/verizon-security-summary",
+      "final_url": "https://www.verizon.com/about/privacy/verizon-security-summary",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-sp500-software",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.verizon.com/about/privacy/verizon-security-summary"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -49857,22 +49909,29 @@
       "name": "Esri",
       "slug": "esri",
       "domain": "esri.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.arcgis.com/en/compliance/compliance.htm",
+      "final_url": "https://trust.arcgis.com/en/compliance/compliance.htm",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_the_United_States",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001, FedRAMP.",
       "list": "wikipedia-software-us",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001",
+        "FedRAMP"
+      ],
+      "links": {
+        "trust": "https://trust.arcgis.com/en/compliance/compliance.htm"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 10,
-        "tier": "silent",
+        "score": 44,
+        "tier": "on-file",
         "factors": {
+          "portal": 20,
+          "marks": 14,
           "longevity": 10
         }
       },
@@ -53727,22 +53786,32 @@
       "name": "Rediff.com",
       "slug": "rediff-com",
       "domain": "rediff.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://businessemail.rediff.com/hosting/scripts/compliance.html",
+      "final_url": "https://businessemail.rediff.com/hosting/scripts/compliance.html",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/List_of_Indian_IT_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001, ISO 27018, ISO 27701.",
       "list": "wikipedia-indian-it",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "ISO 27018",
+        "ISO 27701"
+      ],
+      "links": {
+        "trust": "https://businessemail.rediff.com/hosting/scripts/compliance.html"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 50,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 30
+        }
       }
     },
     {
@@ -56649,22 +56718,26 @@
       "name": "AVG Technologies",
       "slug": "avg-technologies",
       "domain": "avg.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.avg.com/en-us/security",
+      "final_url": "https://www.avg.com/en-us/security",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Computer_security_software_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-computer-security-software",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.avg.com/en-us/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -60282,22 +60355,26 @@
       "name": "Wolfram Research",
       "slug": "wolfram-research",
       "domain": "wolfram.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.wolfram.com/company/trust/",
+      "final_url": "https://www.wolfram.com/company/trust/",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Cloud_computing_providers",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-cloud-computing-providers",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.wolfram.com/company/trust/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -70156,22 +70233,26 @@
       "name": "Veeam",
       "slug": "veeam",
       "domain": "veeam.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.veeam.com/vulnerability-disclosure.html",
+      "final_url": "https://www.veeam.com/vulnerability-disclosure.html",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_France",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-france",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.veeam.com/vulnerability-disclosure.html"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -72826,22 +72907,30 @@
       "name": "Proton AG",
       "slug": "proton-ag",
       "domain": "proton.me",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://proton.me/business/trust",
+      "final_url": "https://proton.me/business/trust",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Switzerland",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001.",
       "list": "wikipedia-software-companies-switzerland",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ],
+      "links": {
+        "trust": "https://proton.me/business/trust"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 40,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 20
+        }
       }
     },
     {
@@ -72941,22 +73030,26 @@
       "name": "Smallpdf.com",
       "slug": "smallpdf-com",
       "domain": "smallpdf.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://smallpdf.com/trust-center",
+      "final_url": "https://smallpdf.com/trust-center",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Switzerland",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-switzerland",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://smallpdf.com/trust-center"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -75862,22 +75955,30 @@
       "name": "QNAP Systems",
       "slug": "qnap-systems",
       "domain": "qnap.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.qnap.com/en/governance/information-security-policy",
+      "final_url": "https://www.qnap.com/en/governance/information-security-policy",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Taiwan",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27017, ISO 27018.",
       "list": "wikipedia-software-companies-taiwan",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27017",
+        "ISO 27018"
+      ],
+      "links": {
+        "security": "https://www.qnap.com/en/governance/information-security-policy"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 28,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 8
+        }
       }
     },
     {
@@ -83036,22 +83137,26 @@
       "name": "Wyze Labs",
       "slug": "wyze-labs",
       "domain": "wyze.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://global.wyze.com/pages/security-trust",
+      "final_url": "https://global.wyze.com/pages/security-trust",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Internet_of_things_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-iot-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://global.wyze.com/pages/security-trust"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -88048,22 +88153,33 @@
       "name": "Bitbucket",
       "slug": "bitbucket",
       "domain": "bitbucket.org",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.atlassian.com/software/bitbucket/features/cloud-security",
+      "final_url": "https://www.atlassian.com/software/bitbucket/features/cloud-security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Project_management_software",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2, SOC 3, ISO 27001, ISO 27018, PCI DSS.",
       "list": "wikipedia-project-management-software",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2",
+        "SOC 3",
+        "ISO 27001",
+        "ISO 27018",
+        "PCI DSS"
+      ],
+      "links": {
+        "security": "https://www.atlassian.com/software/bitbucket/features/cloud-security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 50,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 30
+        }
       }
     },
     {
@@ -90696,22 +90812,31 @@
       "name": "Picsart",
       "slug": "picsart",
       "domain": "picsart.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://picsart.com/api-platform/trust",
+      "final_url": "https://picsart.com/api-platform/trust",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Collaborative_software",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, SOC 3, ISO 27001.",
       "list": "wikipedia-collaborative-software",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "SOC 3",
+        "ISO 27001"
+      ],
+      "links": {
+        "trust": "https://picsart.com/api-platform/trust"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 44,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 24
+        }
       }
     },
     {
@@ -108511,22 +108636,29 @@
       "name": "Ionos",
       "slug": "ionos",
       "domain": "ionos.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://cloud.ionos.de/zertifikate",
+      "final_url": "https://cloud.ionos.de/zertifikate",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Web_hosting",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
       "list": "wikipedia-web-hosting",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "trust": "https://cloud.ionos.de/zertifikate"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -108557,22 +108689,26 @@
       "name": "Infomaniak",
       "slug": "infomaniak",
       "domain": "infomaniak.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.infomaniak.com/en/trust-center",
+      "final_url": "https://www.infomaniak.com/en/trust-center",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Web_hosting",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-web-hosting",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.infomaniak.com/en/trust-center"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -110550,22 +110686,26 @@
       "name": "WP Engine",
       "slug": "wp-engine",
       "domain": "wpengine.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://wpengine.com/security",
+      "final_url": "https://wpengine.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Web_hosting",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-web-hosting",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://wpengine.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -111413,22 +111553,29 @@
       "name": "UserVoice",
       "slug": "uservoice",
       "domain": "uservoice.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://uservoice.com/security-compliance",
+      "final_url": "https://uservoice.com/security-compliance",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_based_in_the_San_Francisco_Bay_Area",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II.",
       "list": "wikipedia-software-sf-bay-area",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II"
+      ],
+      "links": {
+        "security": "https://uservoice.com/security-compliance"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -112730,22 +112877,26 @@
       "name": "Foursquare",
       "slug": "foursquare",
       "domain": "foursquare.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://foursquare.com/security/",
+      "final_url": "https://foursquare.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Online_companies_of_the_United_States",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-online-companies-us",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://foursquare.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -122566,22 +122717,29 @@
       "name": "Prezi",
       "slug": "prezi",
       "domain": "prezi.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://prezi.com/security/",
+      "final_url": "https://prezi.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_established_in_2009",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II.",
       "list": "wikipedia-tech-established-2009",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II"
+      ],
+      "links": {
+        "security": "https://prezi.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -125131,22 +125289,26 @@
       "name": "Informa TechTarget",
       "slug": "informa-techtarget",
       "domain": "techtarget.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.informatechtarget.com/about-us/privacy-and-security-trust-center-overview/",
+      "final_url": "https://www.informatechtarget.com/about-us/privacy-and-security-trust-center-overview/",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_established_in_1999",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-tech-established-1999",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.informatechtarget.com/about-us/privacy-and-security-trust-center-overview/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -126288,22 +126450,29 @@
       "name": "Strato AG",
       "slug": "strato-ag",
       "domain": "strato.de",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.strato.de/sicherheit/",
+      "final_url": "https://www.strato.de/sicherheit/",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_established_in_1997",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
       "list": "wikipedia-tech-established-1997",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "trust": "https://www.strato.de/sicherheit/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -133502,22 +133671,26 @@
       "name": "OverDrive, Inc.",
       "slug": "overdrive-inc",
       "domain": "overdrive.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.overdrive.com/policies/security",
+      "final_url": "https://www.overdrive.com/policies/security",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_based_in_Ohio",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-ohio",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.overdrive.com/policies/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -147958,22 +148131,26 @@
       "name": "Belkin",
       "slug": "belkin",
       "domain": "belkin.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.belkin.com/security-page.html",
+      "final_url": "https://www.belkin.com/security-page.html",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Computer_hardware_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-computer-hardware-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.belkin.com/security-page.html"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -152665,22 +152842,26 @@
       "name": "Synology",
       "slug": "synology",
       "domain": "synology.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.synology.com/en-us/security",
+      "final_url": "https://www.synology.com/en-us/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Computer_hardware_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-computer-hardware-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.synology.com/en-us/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -171364,22 +171545,30 @@
       "name": "Telstra",
       "slug": "telstra",
       "domain": "telstra.com.au",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.telstra.com.au/business-enterprise/support/customer-assurance",
+      "final_url": "https://www.telstra.com.au/business-enterprise/support/customer-assurance",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Telecommunications_companies_of_Australia",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2, ISO 27001.",
       "list": "wikipedia-telecommunications-companies-of-australia",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2",
+        "ISO 27001"
+      ],
+      "links": {
+        "trust": "https://www.telstra.com.au/business-enterprise/support/customer-assurance"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 34,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 14
+        }
       }
     },
     {
@@ -174652,22 +174841,32 @@
       "name": "OKX",
       "slug": "okx",
       "domain": "okx.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.okx.com/en-us/trusted-exchange",
+      "final_url": "https://www.okx.com/en-us/trusted-exchange",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://cloudsecurityalliance.org/star/registry/okx",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, SOC 1, ISO 27001, CSA STAR.",
       "list": "csa-star-registry",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "SOC 1",
+        "ISO 27001",
+        "CSA STAR"
+      ],
+      "links": {
+        "trust": "https://www.okx.com/en-us/trusted-exchange"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 48,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 28
+        }
       }
     },
     {
@@ -175426,22 +175625,26 @@
       "name": "Splashtop Inc.",
       "slug": "splashtop-inc",
       "domain": "splashtop.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.splashtop.com/security",
+      "final_url": "https://www.splashtop.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://cloudsecurityalliance.org/star/registry/splashtop-inc",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "csa-star-registry",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.splashtop.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -180668,22 +180871,26 @@
       "name": "Ziggo",
       "slug": "ziggo",
       "domain": "ziggo.nl",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.ziggo.nl/klantenservice/internet-wifi/veiligheid/meldpunt-beveiligingslekken",
+      "final_url": "https://www.ziggo.nl/klantenservice/internet-wifi/veiligheid/meldpunt-beveiligingslekken",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Telecommunications_companies_of_the_Netherlands",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-telecommunications-companies-of-the-netherlands",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.ziggo.nl/klantenservice/internet-wifi/veiligheid/meldpunt-beveiligingslekken"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -189557,6 +189764,3827 @@
       "certs": [],
       "links": {
         "security": "https://www.eff.org/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6927,
+      "name": "Cloudx",
+      "slug": "cloudx",
+      "domain": "cloudx.io",
+      "found": true,
+      "trust_url": "https://www.cloudx.ai/security",
+      "final_url": "https://www.cloudx.ai/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.cloudx.ai/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.cloudx.ai/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6928,
+      "name": "Therap",
+      "slug": "therap",
+      "domain": "therapservices.net",
+      "found": true,
+      "trust_url": "https://www.therapservices.net/security/",
+      "final_url": "https://www.therapservices.net/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.therapservices.net/security/",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, HIPAA.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2 Type II",
+        "HIPAA"
+      ],
+      "links": {
+        "security": "https://www.therapservices.net/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 36,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 16
+        }
+      }
+    },
+    {
+      "rank": 6929,
+      "name": "Medal",
+      "slug": "medal",
+      "domain": "medal.tv",
+      "found": true,
+      "trust_url": "https://medal.tv/security",
+      "final_url": "https://medal.tv/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://medal.tv/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://medal.tv/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6930,
+      "name": "The FreeBSD Project",
+      "slug": "the-freebsd-project",
+      "domain": "freebsd.org",
+      "found": true,
+      "trust_url": "https://www.freebsd.org/security/",
+      "final_url": "https://www.freebsd.org/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.freebsd.org/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.freebsd.org/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6931,
+      "name": "PyPI",
+      "slug": "pypi",
+      "domain": "pypi.org",
+      "found": true,
+      "trust_url": "https://pypi.org/security/",
+      "final_url": "https://pypi.org/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://pypi.org/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://pypi.org/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6932,
+      "name": "Intent IQ",
+      "slug": "intent-iq",
+      "domain": "intentiq.com",
+      "found": true,
+      "trust_url": "https://trust.intentiq.com",
+      "final_url": "https://trust.intentiq.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.intentiq.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.intentiq.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6933,
+      "name": "Mindbox: автоматизируем маркетинг",
+      "slug": "mindbox",
+      "domain": "mindbox.ru",
+      "found": true,
+      "trust_url": "https://mindbox.ru/security/",
+      "final_url": "https://mindbox.ru/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://mindbox.ru/security/",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "security": "https://mindbox.ru/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
+      }
+    },
+    {
+      "rank": 6934,
+      "name": "Verisoul",
+      "slug": "verisoul",
+      "domain": "verisoul.ai",
+      "found": true,
+      "trust_url": "https://trust.verisoul.ai",
+      "final_url": "https://trust.verisoul.ai",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.verisoul.ai",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.verisoul.ai"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6935,
+      "name": "Y Combinator",
+      "slug": "y-combinator",
+      "domain": "ycombinator.com",
+      "found": true,
+      "trust_url": "https://www.ycombinator.com/security",
+      "final_url": "https://www.ycombinator.com/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.ycombinator.com/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.ycombinator.com/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6936,
+      "name": "Privacymanager",
+      "slug": "privacymanager",
+      "domain": "privacymanager.io",
+      "found": true,
+      "trust_url": "https://privacymgr.com/security",
+      "final_url": "https://privacymgr.com/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://privacymgr.com/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://privacymgr.com/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6937,
+      "name": "Ahrefs",
+      "slug": "ahrefs",
+      "domain": "ahrefs.com",
+      "found": true,
+      "trust_url": "https://trust.ahrefs.com",
+      "final_url": "https://trust.ahrefs.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.ahrefs.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.ahrefs.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6938,
+      "name": "Insider One",
+      "slug": "insider-one",
+      "domain": "useinsider.com",
+      "found": true,
+      "trust_url": "https://insiderone.com/security/",
+      "final_url": "https://insiderone.com/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://insiderone.com/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://insiderone.com/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6939,
+      "name": "Mintegral",
+      "slug": "mintegral",
+      "domain": "mintegral.net",
+      "found": true,
+      "trust_url": "https://www.mintegral.com/en/security",
+      "final_url": "https://www.mintegral.com/en/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.mintegral.com/en/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.mintegral.com/en/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6940,
+      "name": "Kde",
+      "slug": "kde",
+      "domain": "kde.org",
+      "found": true,
+      "trust_url": "https://kde.org/info/security/",
+      "final_url": "https://kde.org/info/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://kde.org/info/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://kde.org/info/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6941,
+      "name": "Signal Messenger",
+      "slug": "signal-messenger",
+      "domain": "signal.org",
+      "found": true,
+      "trust_url": "https://signal.org/security/",
+      "final_url": "https://signal.org/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://signal.org/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://signal.org/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6942,
+      "name": "bunny.net",
+      "slug": "bunny-net",
+      "domain": "bunny.net",
+      "found": true,
+      "trust_url": "https://trust.bunny.net",
+      "final_url": "https://trust.bunny.net",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.bunny.net",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.bunny.net"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6943,
+      "name": "Sardine",
+      "slug": "sardine",
+      "domain": "sardine.ai",
+      "found": true,
+      "trust_url": "https://security.sardine.ai",
+      "final_url": "https://security.sardine.ai",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://security.sardine.ai",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://security.sardine.ai"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6944,
+      "name": "Themeisle",
+      "slug": "themeisle",
+      "domain": "themeisle.com",
+      "found": true,
+      "trust_url": "https://themeisle.com/security/",
+      "final_url": "https://themeisle.com/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://themeisle.com/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://themeisle.com/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6945,
+      "name": "Home Assistant",
+      "slug": "home-assistant",
+      "domain": "home-assistant.io",
+      "found": true,
+      "trust_url": "https://www.home-assistant.io/security",
+      "final_url": "https://www.home-assistant.io/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.home-assistant.io/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.home-assistant.io/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6946,
+      "name": "Gameanalytics",
+      "slug": "gameanalytics",
+      "domain": "gameanalytics.com",
+      "found": true,
+      "trust_url": "https://www.gameanalytics.com/trust",
+      "final_url": "https://www.gameanalytics.com/trust",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.gameanalytics.com/trust",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ],
+      "links": {
+        "trust": "https://www.gameanalytics.com/trust"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 40,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 20
+        }
+      }
+    },
+    {
+      "rank": 6947,
+      "name": "Sonos",
+      "slug": "sonos",
+      "domain": "sonos.com",
+      "found": true,
+      "trust_url": "https://www.sonos.com/en-us/security",
+      "final_url": "https://www.sonos.com/en-us/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.sonos.com/en-us/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.sonos.com/en-us/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6948,
+      "name": "GeoComply",
+      "slug": "geocomply",
+      "domain": "geocomply.com",
+      "found": true,
+      "trust_url": "https://trust.geocomply.com",
+      "final_url": "https://trust.geocomply.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.geocomply.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.geocomply.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6949,
+      "name": "GeneratePress",
+      "slug": "generatepress",
+      "domain": "generatepress.com",
+      "found": true,
+      "trust_url": "https://generatepress.com/security/",
+      "final_url": "https://generatepress.com/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://generatepress.com/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://generatepress.com/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6950,
+      "name": "OWASP Foundation",
+      "slug": "owasp-foundation",
+      "domain": "owasp.org",
+      "found": true,
+      "trust_url": "https://owasp.org/security",
+      "final_url": "https://owasp.org/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://owasp.org/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://owasp.org/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6951,
+      "name": "Analytics Platform - Matomo",
+      "slug": "analytics-platform-matomo",
+      "domain": "matomo.org",
+      "found": true,
+      "trust_url": "https://trust.matomo.org",
+      "final_url": "https://trust.matomo.org",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.matomo.org",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.matomo.org"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6952,
+      "name": "Thomsonreuters",
+      "slug": "thomsonreuters",
+      "domain": "thomsonreuters.com",
+      "found": true,
+      "trust_url": "https://www.thomsonreuters.com/en/trust-center",
+      "final_url": "https://www.thomsonreuters.com/en/trust-center",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.thomsonreuters.com/en/trust-center",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://www.thomsonreuters.com/en/trust-center"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6953,
+      "name": "Judge",
+      "slug": "judge",
+      "domain": "judge.me",
+      "found": true,
+      "trust_url": "https://compliance.judge.me",
+      "final_url": "https://compliance.judge.me",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://compliance.judge.me",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://compliance.judge.me"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6954,
+      "name": "Ouraring",
+      "slug": "ouraring",
+      "domain": "ouraring.com",
+      "found": true,
+      "trust_url": "https://ouraring.com/trust-center",
+      "final_url": "https://ouraring.com/trust-center",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://ouraring.com/trust-center",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2, HIPAA, HITRUST.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2",
+        "HIPAA",
+        "HITRUST"
+      ],
+      "links": {
+        "trust": "https://ouraring.com/trust-center"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 38,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 18
+        }
+      }
+    },
+    {
+      "rank": 6955,
+      "name": "Evernote",
+      "slug": "evernote",
+      "domain": "evernote.com",
+      "found": true,
+      "trust_url": "https://evernote.com/security",
+      "final_url": "https://evernote.com/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://evernote.com/security",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "security": "https://evernote.com/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
+      }
+    },
+    {
+      "rank": 6956,
+      "name": "Callrail",
+      "slug": "callrail",
+      "domain": "callrail.com",
+      "found": true,
+      "trust_url": "https://trust.callrail.com",
+      "final_url": "https://trust.callrail.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.callrail.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.callrail.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6957,
+      "name": "OpenCode",
+      "slug": "opencode",
+      "domain": "opencode.ai",
+      "found": true,
+      "trust_url": "https://trust.opencode.ai",
+      "final_url": "https://trust.opencode.ai",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.opencode.ai",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, SOC 2 Type I.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2 Type II",
+        "SOC 2 Type I"
+      ],
+      "links": {
+        "trust": "https://trust.opencode.ai"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 34,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 14
+        }
+      }
+    },
+    {
+      "rank": 6958,
+      "name": "Incognia",
+      "slug": "incognia",
+      "domain": "incognia.com",
+      "found": true,
+      "trust_url": "https://trust.incognia.com",
+      "final_url": "https://trust.incognia.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.incognia.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.incognia.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6959,
+      "name": "Swishapps",
+      "slug": "swishapps",
+      "domain": "swishapps.ai",
+      "found": true,
+      "trust_url": "https://swish.app/security",
+      "final_url": "https://swish.app/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://swish.app/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://swish.app/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6960,
+      "name": "Simpli",
+      "slug": "simpli",
+      "domain": "simpli.fi",
+      "found": true,
+      "trust_url": "https://trust.simpli.fi",
+      "final_url": "https://trust.simpli.fi",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.simpli.fi",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.simpli.fi"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6961,
+      "name": "Cern",
+      "slug": "cern",
+      "domain": "cern.ch",
+      "found": true,
+      "trust_url": "https://security.web.cern.ch/home/en/index.shtml",
+      "final_url": "https://security.web.cern.ch/home/en/index.shtml",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://security.web.cern.ch/home/en/index.shtml",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://security.web.cern.ch/home/en/index.shtml"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6962,
+      "name": "Pantheonsite",
+      "slug": "pantheonsite",
+      "domain": "pantheonsite.io",
+      "found": true,
+      "trust_url": "https://pantheon.io/platform/security-and-compliance",
+      "final_url": "https://pantheon.io/platform/security-and-compliance",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://pantheon.io/platform/security-and-compliance",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2 Type II"
+      ],
+      "links": {
+        "security": "https://pantheon.io/platform/security-and-compliance"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
+      }
+    },
+    {
+      "rank": 6963,
+      "name": "Rokt",
+      "slug": "rokt",
+      "domain": "rokt.com",
+      "found": true,
+      "trust_url": "https://compliance.rokt.com",
+      "final_url": "https://compliance.rokt.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://compliance.rokt.com",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2, SOC 1, ISO 27001, PCI DSS.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2",
+        "SOC 1",
+        "ISO 27001",
+        "PCI DSS"
+      ],
+      "links": {
+        "trust": "https://compliance.rokt.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 46,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 26
+        }
+      }
+    },
+    {
+      "rank": 6964,
+      "name": "Twingate",
+      "slug": "twingate",
+      "domain": "twingate.com",
+      "found": true,
+      "trust_url": "https://trust.twingate.com",
+      "final_url": "https://trust.twingate.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.twingate.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.twingate.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6965,
+      "name": "Wireshark",
+      "slug": "wireshark",
+      "domain": "wireshark.org",
+      "found": true,
+      "trust_url": "https://www.wireshark.org/security/",
+      "final_url": "https://www.wireshark.org/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.wireshark.org/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.wireshark.org/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6966,
+      "name": "Granola",
+      "slug": "granola",
+      "domain": "granola.ai",
+      "found": true,
+      "trust_url": "https://trust.granola.ai",
+      "final_url": "https://trust.granola.ai",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.granola.ai",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.granola.ai"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6967,
+      "name": "Celtra",
+      "slug": "celtra",
+      "domain": "celtra.com",
+      "found": true,
+      "trust_url": "https://trust.celtra.com",
+      "final_url": "https://trust.celtra.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.celtra.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.celtra.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6968,
+      "name": "Aniview",
+      "slug": "aniview",
+      "domain": "aniview.com",
+      "found": true,
+      "trust_url": "https://aniview.com/trust-center/",
+      "final_url": "https://aniview.com/trust-center/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://aniview.com/trust-center/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://aniview.com/trust-center/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6969,
+      "name": "Modrinth",
+      "slug": "modrinth",
+      "domain": "modrinth.com",
+      "found": true,
+      "trust_url": "https://modrinth.com/legal/security",
+      "final_url": "https://modrinth.com/legal/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://modrinth.com/legal/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://modrinth.com/legal/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6970,
+      "name": "Axis",
+      "slug": "axis",
+      "domain": "axis.com",
+      "found": true,
+      "trust_url": "https://www.axis.com/trust-center",
+      "final_url": "https://www.axis.com/trust-center",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.axis.com/trust-center",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://www.axis.com/trust-center"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6971,
+      "name": "Razorpay",
+      "slug": "razorpay",
+      "domain": "razorpay.com",
+      "found": true,
+      "trust_url": "https://razorpay.com/security/",
+      "final_url": "https://razorpay.com/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://razorpay.com/security/",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2, ISO 27001, PCI DSS.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2",
+        "ISO 27001",
+        "PCI DSS"
+      ],
+      "links": {
+        "security": "https://razorpay.com/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 42,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 22
+        }
+      }
+    },
+    {
+      "rank": 6972,
+      "name": "Joomla!",
+      "slug": "joomla",
+      "domain": "joomla.org",
+      "found": true,
+      "trust_url": "https://developer.joomla.org/security.html",
+      "final_url": "https://developer.joomla.org/security.html",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://developer.joomla.org/security.html",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://developer.joomla.org/security.html"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6973,
+      "name": "Bitwarden",
+      "slug": "bitwarden",
+      "domain": "bitwarden.com",
+      "found": true,
+      "trust_url": "https://bitwarden.com/compliance/",
+      "final_url": "https://bitwarden.com/compliance/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://bitwarden.com/compliance/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://bitwarden.com/compliance/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6974,
+      "name": "Sanity.io",
+      "slug": "sanity-io",
+      "domain": "sanity.io",
+      "found": true,
+      "trust_url": "https://www.sanity.io/security",
+      "final_url": "https://www.sanity.io/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.sanity.io/security",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2 Type II"
+      ],
+      "links": {
+        "security": "https://www.sanity.io/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
+      }
+    },
+    {
+      "rank": 6975,
+      "name": "CodeAI",
+      "slug": "codeai",
+      "domain": "code.org",
+      "found": true,
+      "trust_url": "https://code.org/en-US/security",
+      "final_url": "https://code.org/en-US/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://code.org/en-US/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://code.org/en-US/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6976,
+      "name": "Tinder",
+      "slug": "tinder",
+      "domain": "tinder.com",
+      "found": true,
+      "trust_url": "https://tinder.com/security/intl/en/",
+      "final_url": "https://tinder.com/security/intl/en/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://tinder.com/security/intl/en/",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001, ISO 27017, ISO 27701.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "ISO 27001",
+        "ISO 27017",
+        "ISO 27701"
+      ],
+      "links": {
+        "security": "https://tinder.com/security/intl/en/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 40,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 20
+        }
+      }
+    },
+    {
+      "rank": 6977,
+      "name": "MariaDB.org",
+      "slug": "mariadb-org",
+      "domain": "mariadb.org",
+      "found": true,
+      "trust_url": "https://mariadb.com/docs/server/security/cve",
+      "final_url": "https://mariadb.com/docs/server/security/cve",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://mariadb.com/docs/server/security/cve",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://mariadb.com/docs/server/security/cve"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6978,
+      "name": "Netbird",
+      "slug": "netbird",
+      "domain": "netbird.io",
+      "found": true,
+      "trust_url": "https://trust.netbird.io",
+      "final_url": "https://trust.netbird.io",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.netbird.io",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.netbird.io"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6979,
+      "name": "RIPE Network Coordination Center",
+      "slug": "ripe-network-coordination-center",
+      "domain": "ripe.net",
+      "found": true,
+      "trust_url": "https://trust.ripe.net",
+      "final_url": "https://trust.ripe.net",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.ripe.net",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.ripe.net"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6980,
+      "name": "Files.com",
+      "slug": "files-com",
+      "domain": "actionverb.com",
+      "found": true,
+      "trust_url": "https://www.files.com/compliance",
+      "final_url": "https://www.files.com/compliance",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.files.com/compliance",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://www.files.com/compliance"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6981,
+      "name": "DEV Community",
+      "slug": "dev-community",
+      "domain": "dev.to",
+      "found": true,
+      "trust_url": "https://dev.to/security",
+      "final_url": "https://dev.to/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://dev.to/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://dev.to/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6982,
+      "name": "Feedly",
+      "slug": "feedly",
+      "domain": "feedly.com",
+      "found": true,
+      "trust_url": "https://feedly.com/legal/security",
+      "final_url": "https://feedly.com/legal/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://feedly.com/legal/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://feedly.com/legal/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6983,
+      "name": "RTE.ie",
+      "slug": "rte-ie",
+      "domain": "rte.ie",
+      "found": true,
+      "trust_url": "https://trust.rte.ie",
+      "final_url": "https://trust.rte.ie",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.rte.ie",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.rte.ie"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6984,
+      "name": "Zeotap",
+      "slug": "zeotap",
+      "domain": "zeotap.com",
+      "found": true,
+      "trust_url": "https://trust.zeotap.com",
+      "final_url": "https://trust.zeotap.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.zeotap.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.zeotap.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6985,
+      "name": "Todoist",
+      "slug": "todoist",
+      "domain": "todoist.com",
+      "found": true,
+      "trust_url": "https://www.todoist.com/security",
+      "final_url": "https://www.todoist.com/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.todoist.com/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.todoist.com/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6986,
+      "name": "Coingecko",
+      "slug": "coingecko",
+      "domain": "coingecko.com",
+      "found": true,
+      "trust_url": "https://trust.coingecko.com",
+      "final_url": "https://trust.coingecko.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.coingecko.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.coingecko.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6987,
+      "name": "Expo",
+      "slug": "expo",
+      "domain": "expo.dev",
+      "found": true,
+      "trust_url": "https://expo.dev/trust",
+      "final_url": "https://expo.dev/trust",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://expo.dev/trust",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2 Type II"
+      ],
+      "links": {
+        "trust": "https://expo.dev/trust"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
+      }
+    },
+    {
+      "rank": 6988,
+      "name": "Atera",
+      "slug": "atera",
+      "domain": "atera.com",
+      "found": true,
+      "trust_url": "https://trust.atera.com",
+      "final_url": "https://trust.atera.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.atera.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.atera.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6989,
+      "name": "Domaintools",
+      "slug": "domaintools",
+      "domain": "domaintools.com",
+      "found": true,
+      "trust_url": "https://trust.domaintools.com",
+      "final_url": "https://trust.domaintools.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.domaintools.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.domaintools.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6990,
+      "name": "Ximalaya",
+      "slug": "ximalaya",
+      "domain": "ximalaya.com",
+      "found": true,
+      "trust_url": "https://security.ximalaya.com",
+      "final_url": "https://security.ximalaya.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://security.ximalaya.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://security.ximalaya.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6991,
+      "name": "Higgsfield",
+      "slug": "higgsfield",
+      "domain": "higgsfield.ai",
+      "found": true,
+      "trust_url": "https://trust.higgsfield.ai",
+      "final_url": "https://trust.higgsfield.ai",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.higgsfield.ai",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.higgsfield.ai"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6992,
+      "name": "Kit",
+      "slug": "kit",
+      "domain": "kit.com",
+      "found": true,
+      "trust_url": "https://kit.com/security",
+      "final_url": "https://kit.com/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://kit.com/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://kit.com/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6993,
+      "name": "Plausible Analytics",
+      "slug": "plausible-analytics",
+      "domain": "plausible.io",
+      "found": true,
+      "trust_url": "https://plausible.io/security",
+      "final_url": "https://plausible.io/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://plausible.io/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://plausible.io/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6994,
+      "name": "XE",
+      "slug": "xe",
+      "domain": "xe.com",
+      "found": true,
+      "trust_url": "https://www.xe.com/en-us/security/",
+      "final_url": "https://www.xe.com/en-us/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.xe.com/en-us/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.xe.com/en-us/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6995,
+      "name": "Growthbook",
+      "slug": "growthbook",
+      "domain": "growthbook.io",
+      "found": true,
+      "trust_url": "https://trust.growthbook.io",
+      "final_url": "https://trust.growthbook.io",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.growthbook.io",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.growthbook.io"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6996,
+      "name": "Gohugo",
+      "slug": "gohugo",
+      "domain": "gohugo.io",
+      "found": true,
+      "trust_url": "https://gohugo.io/about/security/",
+      "final_url": "https://gohugo.io/about/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://gohugo.io/about/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://gohugo.io/about/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6997,
+      "name": "Oray",
+      "slug": "oray",
+      "domain": "oray.com",
+      "found": true,
+      "trust_url": "https://security.oray.com",
+      "final_url": "https://security.oray.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://security.oray.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://security.oray.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6998,
+      "name": "Bynder",
+      "slug": "bynder",
+      "domain": "bynder.com",
+      "found": true,
+      "trust_url": "https://trust.bynder.com",
+      "final_url": "https://trust.bynder.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.bynder.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.bynder.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 6999,
+      "name": "LibreOffice",
+      "slug": "libreoffice",
+      "domain": "libreoffice.org",
+      "found": true,
+      "trust_url": "https://www.libreoffice.org/security/",
+      "final_url": "https://www.libreoffice.org/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.libreoffice.org/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.libreoffice.org/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7000,
+      "name": "Localytics",
+      "slug": "localytics",
+      "domain": "localytics.com",
+      "found": true,
+      "trust_url": "https://localytics.com/security",
+      "final_url": "https://localytics.com/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://localytics.com/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://localytics.com/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7001,
+      "name": "Alchemy",
+      "slug": "alchemy",
+      "domain": "alchemy.com",
+      "found": true,
+      "trust_url": "https://www.alchemy.com/security",
+      "final_url": "https://www.alchemy.com/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.alchemy.com/security",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2 Type II"
+      ],
+      "links": {
+        "security": "https://www.alchemy.com/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
+      }
+    },
+    {
+      "rank": 7002,
+      "name": "SaleSmartly",
+      "slug": "salesmartly",
+      "domain": "salesmartly.com",
+      "found": true,
+      "trust_url": "https://www.salesmartly.com/security/",
+      "final_url": "https://www.salesmartly.com/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.salesmartly.com/security/",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001, ISO 27701.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "ISO 27001",
+        "ISO 27701"
+      ],
+      "links": {
+        "security": "https://www.salesmartly.com/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 36,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 16
+        }
+      }
+    },
+    {
+      "rank": 7003,
+      "name": "Openoffice",
+      "slug": "openoffice",
+      "domain": "openoffice.org",
+      "found": true,
+      "trust_url": "https://openoffice.apache.org/security.html",
+      "final_url": "https://openoffice.apache.org/security.html",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://openoffice.apache.org/security.html",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://openoffice.apache.org/security.html"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7004,
+      "name": "Kubernetes",
+      "slug": "kubernetes",
+      "domain": "kubernetes.io",
+      "found": true,
+      "trust_url": "https://kubernetes.io/docs/reference/issues-security/security/",
+      "final_url": "https://kubernetes.io/docs/reference/issues-security/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://kubernetes.io/docs/reference/issues-security/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://kubernetes.io/docs/reference/issues-security/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7005,
+      "name": "SundaySky",
+      "slug": "sundaysky",
+      "domain": "sundaysky.com",
+      "found": true,
+      "trust_url": "https://trust.sundaysky.com",
+      "final_url": "https://trust.sundaysky.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.sundaysky.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.sundaysky.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7006,
+      "name": "Eclipse Foundation",
+      "slug": "eclipse-foundation",
+      "domain": "eclipse.org",
+      "found": true,
+      "trust_url": "https://www.eclipse.org/security/",
+      "final_url": "https://www.eclipse.org/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.eclipse.org/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.eclipse.org/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7007,
+      "name": "Termly",
+      "slug": "termly",
+      "domain": "termly.io",
+      "found": true,
+      "trust_url": "https://termly.io/security-faq/",
+      "final_url": "https://termly.io/security-faq/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://termly.io/security-faq/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://termly.io/security-faq/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7008,
+      "name": "Seek",
+      "slug": "seek",
+      "domain": "seek.com",
+      "found": true,
+      "trust_url": "https://trust.seek.com",
+      "final_url": "https://trust.seek.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.seek.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.seek.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7009,
+      "name": "Roche",
+      "slug": "roche",
+      "domain": "roche.com",
+      "found": true,
+      "trust_url": "https://www.roche.com/about/strategy/security",
+      "final_url": "https://www.roche.com/about/strategy/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.roche.com/about/strategy/security",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001, ISO 27701, HITRUST, Cyber Essentials.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "ISO 27701",
+        "HITRUST",
+        "Cyber Essentials"
+      ],
+      "links": {
+        "security": "https://www.roche.com/about/strategy/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 58,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 38
+        }
+      }
+    },
+    {
+      "rank": 7010,
+      "name": "Syncthing",
+      "slug": "syncthing",
+      "domain": "syncthing.net",
+      "found": true,
+      "trust_url": "https://syncthing.net/security/",
+      "final_url": "https://syncthing.net/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://syncthing.net/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://syncthing.net/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7011,
+      "name": "DJI Official",
+      "slug": "dji-official",
+      "domain": "dji.com",
+      "found": true,
+      "trust_url": "https://security.dji.com/zh",
+      "final_url": "https://security.dji.com/zh",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://security.dji.com/zh",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://security.dji.com/zh"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7012,
+      "name": "Wufoo",
+      "slug": "wufoo",
+      "domain": "wufoo.com",
+      "found": true,
+      "trust_url": "https://www.wufoo.com/security/",
+      "final_url": "https://www.wufoo.com/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.wufoo.com/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.wufoo.com/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7013,
+      "name": "Illuminate Education",
+      "slug": "illuminate-education",
+      "domain": "illuminateed.com",
+      "found": true,
+      "trust_url": "https://www.illuminateed.com/resources/security-privacy/",
+      "final_url": "https://www.illuminateed.com/resources/security-privacy/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.illuminateed.com/resources/security-privacy/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.illuminateed.com/resources/security-privacy/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7014,
+      "name": "N8n",
+      "slug": "n8n",
+      "domain": "n8n.io",
+      "found": true,
+      "trust_url": "https://n8n.io/legal/security/",
+      "final_url": "https://n8n.io/legal/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://n8n.io/legal/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://n8n.io/legal/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7015,
+      "name": "Niceincontact",
+      "slug": "niceincontact",
+      "domain": "niceincontact.com",
+      "found": true,
+      "trust_url": "https://www.nice.com/company/trust-center",
+      "final_url": "https://www.nice.com/company/trust-center",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.nice.com/company/trust-center",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2, ISO 27001, FedRAMP, HITRUST.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2",
+        "ISO 27001",
+        "FedRAMP",
+        "HITRUST"
+      ],
+      "links": {
+        "trust": "https://www.nice.com/company/trust-center"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 46,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 26
+        }
+      }
+    },
+    {
+      "rank": 7016,
+      "name": "impact.com",
+      "slug": "impact-com",
+      "domain": "impact.com",
+      "found": true,
+      "trust_url": "https://trust.impact.com",
+      "final_url": "https://trust.impact.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.impact.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.impact.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7017,
+      "name": "Rebuyengine",
+      "slug": "rebuyengine",
+      "domain": "rebuyengine.com",
+      "found": true,
+      "trust_url": "https://trust.rebuyengine.com",
+      "final_url": "https://trust.rebuyengine.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.rebuyengine.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.rebuyengine.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7018,
+      "name": "ExpressVPN",
+      "slug": "expressvpn",
+      "domain": "expressvpn.com",
+      "found": true,
+      "trust_url": "https://www.expressvpn.com/trust",
+      "final_url": "https://www.expressvpn.com/trust",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.expressvpn.com/trust",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "trust": "https://www.expressvpn.com/trust"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
+      }
+    },
+    {
+      "rank": 7019,
+      "name": "Arin",
+      "slug": "arin",
+      "domain": "arin.net",
+      "found": true,
+      "trust_url": "https://www.arin.net/reference/materials/security/",
+      "final_url": "https://www.arin.net/reference/materials/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.arin.net/reference/materials/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.arin.net/reference/materials/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7020,
+      "name": "Netgate",
+      "slug": "netgate",
+      "domain": "netgate.com",
+      "found": true,
+      "trust_url": "https://www.netgate.com/security",
+      "final_url": "https://www.netgate.com/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.netgate.com/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.netgate.com/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7021,
+      "name": "ParentSquare",
+      "slug": "parentsquare",
+      "domain": "parentsquare.com",
+      "found": true,
+      "trust_url": "https://trust.parentsquare.com",
+      "final_url": "https://trust.parentsquare.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.parentsquare.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.parentsquare.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7022,
+      "name": "WebEngage",
+      "slug": "webengage",
+      "domain": "webengage.com",
+      "found": true,
+      "trust_url": "https://webengage.com/security/",
+      "final_url": "https://webengage.com/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://webengage.com/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://webengage.com/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7023,
+      "name": "Blueconic",
+      "slug": "blueconic",
+      "domain": "blueconic.net",
+      "found": true,
+      "trust_url": "https://www.blueconic.com/trust-center",
+      "final_url": "https://www.blueconic.com/trust-center",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.blueconic.com/trust-center",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://www.blueconic.com/trust-center"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7024,
+      "name": "Model Context Protocol",
+      "slug": "model-context-protocol",
+      "domain": "modelcontextprotocol.io",
+      "found": true,
+      "trust_url": "https://security.modelcontextprotocol.io",
+      "final_url": "https://security.modelcontextprotocol.io",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://security.modelcontextprotocol.io",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://security.modelcontextprotocol.io"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7025,
+      "name": "Gentoo",
+      "slug": "gentoo",
+      "domain": "gentoo.org",
+      "found": true,
+      "trust_url": "https://security.gentoo.org",
+      "final_url": "https://security.gentoo.org",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://security.gentoo.org",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://security.gentoo.org"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7026,
+      "name": "Kugou",
+      "slug": "kugou",
+      "domain": "kugou.com",
+      "found": true,
+      "trust_url": "https://security.kugou.com",
+      "final_url": "https://security.kugou.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://security.kugou.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://security.kugou.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7027,
+      "name": "Vecteezy",
+      "slug": "vecteezy",
+      "domain": "vecteezy.com",
+      "found": true,
+      "trust_url": "https://trust.vecteezy.com",
+      "final_url": "https://trust.vecteezy.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.vecteezy.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.vecteezy.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7028,
+      "name": "Gameforge",
+      "slug": "gameforge",
+      "domain": "gameforge.com",
+      "found": true,
+      "trust_url": "https://security.gameforge.com",
+      "final_url": "https://security.gameforge.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://security.gameforge.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://security.gameforge.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7029,
+      "name": "Janeapp",
+      "slug": "janeapp",
+      "domain": "janeapp.com",
+      "found": true,
+      "trust_url": "https://jane.app/security-and-trust",
+      "final_url": "https://jane.app/security-and-trust",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://jane.app/security-and-trust",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, HIPAA, PCI DSS.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2 Type II",
+        "HIPAA",
+        "PCI DSS"
+      ],
+      "links": {
+        "security": "https://jane.app/security-and-trust"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 44,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 24
+        }
+      }
+    },
+    {
+      "rank": 7030,
+      "name": "Bolt",
+      "slug": "bolt",
+      "domain": "bolt.eu",
+      "found": true,
+      "trust_url": "https://bolt.eu/en/security/",
+      "final_url": "https://bolt.eu/en/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://bolt.eu/en/security/",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001, PCI DSS.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "ISO 27001",
+        "PCI DSS"
+      ],
+      "links": {
+        "security": "https://bolt.eu/en/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 38,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 18
+        }
+      }
+    },
+    {
+      "rank": 7031,
+      "name": "Obsidian",
+      "slug": "obsidian",
+      "domain": "obsidian.md",
+      "found": true,
+      "trust_url": "https://obsidian.md/security",
+      "final_url": "https://obsidian.md/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://obsidian.md/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://obsidian.md/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7032,
+      "name": "Cal.com",
+      "slug": "cal-com",
+      "domain": "cal.com",
+      "found": true,
+      "trust_url": "https://trust.cal.com",
+      "final_url": "https://trust.cal.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.cal.com",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2, ISO 27001, HIPAA.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2",
+        "ISO 27001",
+        "HIPAA"
+      ],
+      "links": {
+        "trust": "https://trust.cal.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 40,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 20
+        }
+      }
+    },
+    {
+      "rank": 7033,
+      "name": "Hudl",
+      "slug": "hudl",
+      "domain": "hudl.com",
+      "found": true,
+      "trust_url": "https://www.hudl.com/security",
+      "final_url": "https://www.hudl.com/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.hudl.com/security",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2"
+      ],
+      "links": {
+        "security": "https://www.hudl.com/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 24,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 4
+        }
+      }
+    },
+    {
+      "rank": 7034,
+      "name": "Granicus",
+      "slug": "granicus",
+      "domain": "govdelivery.com",
+      "found": true,
+      "trust_url": "https://granicus.com/trust-center/",
+      "final_url": "https://granicus.com/trust-center/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://granicus.com/trust-center/",
+      "summary": "Official page on file. Marks cited from public HTML: HIPAA.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "HIPAA"
+      ],
+      "links": {
+        "trust": "https://granicus.com/trust-center/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 26,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 6
+        }
+      }
+    },
+    {
+      "rank": 7035,
+      "name": "Lifeaiot",
+      "slug": "lifeaiot",
+      "domain": "lifeaiot.com",
+      "found": true,
+      "trust_url": "https://lifeaiot.com/security",
+      "final_url": "https://lifeaiot.com/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://lifeaiot.com/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://lifeaiot.com/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7036,
+      "name": "Kiro",
+      "slug": "kiro",
+      "domain": "kiro.dev",
+      "found": true,
+      "trust_url": "https://kiro.dev/docs/privacy-and-security/compliance-validation/",
+      "final_url": "https://kiro.dev/docs/privacy-and-security/compliance-validation/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://kiro.dev/docs/privacy-and-security/compliance-validation/",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ],
+      "links": {
+        "security": "https://kiro.dev/docs/privacy-and-security/compliance-validation/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 40,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 20
+        }
+      }
+    },
+    {
+      "rank": 7037,
+      "name": "Ethereum (ETH) Blockchain Explorer",
+      "slug": "ethereum-eth-blockchain-explorer",
+      "domain": "etherscan.io",
+      "found": true,
+      "trust_url": "https://trust.etherscan.io",
+      "final_url": "https://trust.etherscan.io",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.etherscan.io",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.etherscan.io"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7038,
+      "name": "Genially",
+      "slug": "genially",
+      "domain": "genially.com",
+      "found": true,
+      "trust_url": "https://trust.genially.com",
+      "final_url": "https://trust.genially.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.genially.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.genially.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7039,
+      "name": "Helpshift",
+      "slug": "helpshift",
+      "domain": "helpshift.com",
+      "found": true,
+      "trust_url": "https://www.helpshift.com/security",
+      "final_url": "https://www.helpshift.com/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.helpshift.com/security",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2, ISO 27001, HIPAA.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2",
+        "ISO 27001",
+        "HIPAA"
+      ],
+      "links": {
+        "security": "https://www.helpshift.com/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 40,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 20
+        }
+      }
+    },
+    {
+      "rank": 7040,
+      "name": "Магнит",
+      "slug": "magnit",
+      "domain": "magnit.ru",
+      "found": true,
+      "trust_url": "https://magnit.ru/security",
+      "final_url": "https://magnit.ru/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://magnit.ru/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://magnit.ru/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7041,
+      "name": "phpMyAdmin",
+      "slug": "phpmyadmin",
+      "domain": "phpmyadmin.net",
+      "found": true,
+      "trust_url": "https://www.phpmyadmin.net/security/",
+      "final_url": "https://www.phpmyadmin.net/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.phpmyadmin.net/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.phpmyadmin.net/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7042,
+      "name": "Amplify",
+      "slug": "amplify",
+      "domain": "amplify.com",
+      "found": true,
+      "trust_url": "https://amplify.com/trust-center/",
+      "final_url": "https://amplify.com/trust-center/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://amplify.com/trust-center/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://amplify.com/trust-center/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7043,
+      "name": "Kucoin",
+      "slug": "kucoin",
+      "domain": "kucoin.com",
+      "found": true,
+      "trust_url": "https://www.kucoin.com/security",
+      "final_url": "https://www.kucoin.com/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.kucoin.com/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.kucoin.com/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7044,
+      "name": "Airbridge",
+      "slug": "airbridge",
+      "domain": "airbridge.io",
+      "found": true,
+      "trust_url": "https://www.airbridge.io/en/information-security",
+      "final_url": "https://www.airbridge.io/en/information-security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.airbridge.io/en/information-security",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001, ISO 27017, ISO 27018.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "ISO 27017",
+        "ISO 27018"
+      ],
+      "links": {
+        "security": "https://www.airbridge.io/en/information-security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 48,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 28
+        }
+      }
+    },
+    {
+      "rank": 7045,
+      "name": "Rust Lang",
+      "slug": "rust-lang",
+      "domain": "rust-lang.org",
+      "found": true,
+      "trust_url": "https://rust-lang.org/policies/security/",
+      "final_url": "https://rust-lang.org/policies/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://rust-lang.org/policies/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://rust-lang.org/policies/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7046,
+      "name": "Kalshi",
+      "slug": "kalshi",
+      "domain": "kalshi.com",
+      "found": true,
+      "trust_url": "https://trust.kalshi.com",
+      "final_url": "https://trust.kalshi.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.kalshi.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.kalshi.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7047,
+      "name": "Bambuser",
+      "slug": "bambuser",
+      "domain": "bambuser.com",
+      "found": true,
+      "trust_url": "https://bambuser.com/security",
+      "final_url": "https://bambuser.com/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://bambuser.com/security",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "security": "https://bambuser.com/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
+      }
+    },
+    {
+      "rank": 7048,
+      "name": "Beehiiv",
+      "slug": "beehiiv",
+      "domain": "beehiiv.com",
+      "found": true,
+      "trust_url": "https://security.beehiiv.com",
+      "final_url": "https://security.beehiiv.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://security.beehiiv.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://security.beehiiv.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7049,
+      "name": "Rhombus",
+      "slug": "rhombus",
+      "domain": "rhombus.com",
+      "found": true,
+      "trust_url": "https://www.rhombus.com/trust/",
+      "final_url": "https://www.rhombus.com/trust/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.rhombus.com/trust/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://www.rhombus.com/trust/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7050,
+      "name": "Coda",
+      "slug": "coda",
+      "domain": "coda.io",
+      "found": true,
+      "trust_url": "https://coda.io/trust",
+      "final_url": "https://coda.io/trust",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://coda.io/trust",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://coda.io/trust"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7051,
+      "name": "Onepeloton",
+      "slug": "onepeloton",
+      "domain": "onepeloton.com",
+      "found": true,
+      "trust_url": "https://www.onepeloton.com/security",
+      "final_url": "https://www.onepeloton.com/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.onepeloton.com/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.onepeloton.com/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7052,
+      "name": "Tripo3d",
+      "slug": "tripo3d",
+      "domain": "tripo3d.ai",
+      "found": true,
+      "trust_url": "https://vastworld.ai/trust",
+      "final_url": "https://vastworld.ai/trust",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://vastworld.ai/trust",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://vastworld.ai/trust"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7053,
+      "name": "Govee",
+      "slug": "govee",
+      "domain": "govee.com",
+      "found": true,
+      "trust_url": "https://security.govee.com",
+      "final_url": "https://security.govee.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://security.govee.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://security.govee.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7054,
+      "name": "KAYAK",
+      "slug": "kayak",
+      "domain": "kayak.com",
+      "found": true,
+      "trust_url": "https://www.kayak.com/c/security/",
+      "final_url": "https://www.kayak.com/c/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.kayak.com/c/security/",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, PCI DSS.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2 Type II",
+        "PCI DSS"
+      ],
+      "links": {
+        "security": "https://www.kayak.com/c/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 38,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 18
+        }
+      }
+    },
+    {
+      "rank": 7055,
+      "name": "PointClickCare",
+      "slug": "pointclickcare",
+      "domain": "pointclickcare.com",
+      "found": true,
+      "trust_url": "https://trust.pointclickcare.com",
+      "final_url": "https://trust.pointclickcare.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.pointclickcare.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.pointclickcare.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7056,
+      "name": "4chan",
+      "slug": "4chan",
+      "domain": "4chan.org",
+      "found": true,
+      "trust_url": "https://4chan.org/security",
+      "final_url": "https://4chan.org/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://4chan.org/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://4chan.org/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7057,
+      "name": "Harmonicsecurity",
+      "slug": "harmonicsecurity",
+      "domain": "harmonicsecurity.app",
+      "found": true,
+      "trust_url": "https://trust.harmonic.security/",
+      "final_url": "https://trust.harmonic.security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.harmonic.security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://trust.harmonic.security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7058,
+      "name": "Mintt Studio",
+      "slug": "mintt-studio",
+      "domain": "nfcube.com",
+      "found": true,
+      "trust_url": "https://minttstudio.com/trust-center",
+      "final_url": "https://minttstudio.com/trust-center",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://minttstudio.com/trust-center",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://minttstudio.com/trust-center"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7059,
+      "name": "Jivo",
+      "slug": "jivo",
+      "domain": "jivo.ru",
+      "found": true,
+      "trust_url": "https://www.jivo.ru/security/",
+      "final_url": "https://www.jivo.ru/security/",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.jivo.ru/security/",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.jivo.ru/security/"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7060,
+      "name": "Manus",
+      "slug": "manus",
+      "domain": "manus.im",
+      "found": true,
+      "trust_url": "https://trust.manus.im",
+      "final_url": "https://trust.manus.im",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.manus.im",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.manus.im"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7061,
+      "name": "Prismic",
+      "slug": "prismic",
+      "domain": "prismic.io",
+      "found": true,
+      "trust_url": "https://prismic.io/legal/security",
+      "final_url": "https://prismic.io/legal/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://prismic.io/legal/security",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2, SOC 1, SOC 3, ISO 27001, ISO 27017, ISO 27018, CSA STAR.",
+      "list": "tranco-top-10k",
+      "certs": [
+        "SOC 2",
+        "SOC 1",
+        "SOC 3",
+        "ISO 27001",
+        "ISO 27017",
+        "ISO 27018",
+        "CSA STAR"
+      ],
+      "links": {
+        "security": "https://prismic.io/legal/security"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 54,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 34
+        }
+      }
+    },
+    {
+      "rank": 7062,
+      "name": "Raptive",
+      "slug": "raptive",
+      "domain": "raptive.com",
+      "found": true,
+      "trust_url": "https://trust.raptive.com",
+      "final_url": "https://trust.raptive.com",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://trust.raptive.com",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "trust": "https://trust.raptive.com"
+      },
+      "subprocessors": [],
+      "disclosure": {
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
+      }
+    },
+    {
+      "rank": 7063,
+      "name": "Attentivemobile",
+      "slug": "attentivemobile",
+      "domain": "attentivemobile.com",
+      "found": true,
+      "trust_url": "https://www.attentive.com/legal/security",
+      "final_url": "https://www.attentive.com/legal/security",
+      "vendor": "unknown",
+      "title": "",
+      "probed": 1,
+      "source": "https://www.attentive.com/legal/security",
+      "summary": "Official page on file.",
+      "list": "tranco-top-10k",
+      "certs": [],
+      "links": {
+        "security": "https://www.attentive.com/legal/security"
       },
       "subprocessors": [],
       "disclosure": {
