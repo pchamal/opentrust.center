@@ -4207,8 +4207,16 @@ def test_live_ledger_when_present() -> None:
     )
     check(not (pub_applovin.get("certs") or []), "applovin marks stay open")
 
+    pub_appfolio = by_pub["appfolio"]
+    check(pub_appfolio.get("found") is True, "appfolio Official page is on file")
+    check(
+        pub_appfolio.get("trust_url") == "https://www.appfolio.com/trust",
+        "appfolio Official page is the trust page",
+    )
+    check(not (pub_appfolio.get("certs") or []), "appfolio marks stay open")
+
     for slug in batch_1030_pm:
-        if slug in shipped_1030_pm or slug == "applovin":
+        if slug in shipped_1030_pm or slug in ("applovin", "appfolio"):
             continue
         check(completeness(by_pub[slug]) == 0, f"{slug} Completeness stays 0")
         check(by_pub[slug].get("found") is False, f"{slug} Official page stays open")
@@ -4570,8 +4578,16 @@ def test_live_ledger_when_present() -> None:
     check(not (pub_award.get("certs") or []), "awardwallet marks stay open")
     check(not ((pub_award.get("instruments") or {}).get("dpa") or {}).get("url"), "awardwallet DPA stays open")
 
+    pub_avg = by_pub["avg-technologies"]
+    check(pub_avg.get("found") is True, "avg-technologies Official page is on file")
+    check(
+        pub_avg.get("trust_url") == "https://www.avg.com/en-us/security",
+        "avg-technologies Official page is the disclosure policy",
+    )
+    check(not (pub_avg.get("certs") or []), "avg-technologies marks stay open")
+
     for slug in batch_1104_am:
-        if slug in shipped_1104:
+        if slug in shipped_1104 or slug == "avg-technologies":
             continue
         check(completeness(by_pub[slug]) == 0, f"{slug} Completeness stays 0")
         check(by_pub[slug].get("found") is False, f"{slug} Official page stays open")
@@ -4727,8 +4743,16 @@ def test_live_ledger_when_present() -> None:
     check(not (pub_beh.get("certs") or []), "behringer marks stay open")
     check(not ((pub_beh.get("instruments") or {}).get("dpa") or {}).get("url"), "behringer DPA stays open")
 
+    pub_belkin = by_pub["belkin"]
+    check(pub_belkin.get("found") is True, "belkin Official page is on file")
+    check(
+        pub_belkin.get("trust_url") == "https://www.belkin.com/security-page.html",
+        "belkin Official page is the vulnerability report page",
+    )
+    check(not (pub_belkin.get("certs") or []), "belkin marks stay open")
+
     for slug in batch_1105_pm:
-        if slug in shipped_1105_pm:
+        if slug in shipped_1105_pm or slug == "belkin":
             continue
         check(completeness(by_pub[slug]) == 0, f"{slug} Completeness stays 0")
         check(by_pub[slug].get("found") is False, f"{slug} Official page stays open")
@@ -4873,8 +4897,17 @@ def test_live_ledger_when_present() -> None:
         "blend security instrument URL",
     )
 
+    pub_bitbucket = by_pub["bitbucket"]
+    check(pub_bitbucket.get("found") is True, "bitbucket Official page is on file")
+    check(
+        pub_bitbucket.get("trust_url")
+        == "https://www.atlassian.com/software/bitbucket/features/cloud-security",
+        "bitbucket Official page is the Atlassian cloud security page",
+    )
+    check("SOC 2" in (pub_bitbucket.get("certs") or []), "bitbucket SOC 2 is on file")
+
     for slug in batch_1106_pm:
-        if slug in shipped_1106_pm:
+        if slug in shipped_1106_pm or slug == "bitbucket":
             continue
         check(completeness(by_pub[slug]) == 0, f"{slug} Completeness stays 0")
         check(by_pub[slug].get("found") is False, f"{slug} Official page stays open")
