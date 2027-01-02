@@ -1663,18 +1663,18 @@ expect(
 );
 const tanla = bySlug["tanla-platforms"];
 expect(
-  "tanla Completeness is years; LBS article is not Official page",
-  tanla.found === false &&
-    !tanla.trust_url &&
+  "tanla Completeness is page, marks, and years",
+  tanla.found === true &&
+    tanla.trust_url === "https://tanla.com/trust-center" &&
     tanla.founded_year === 1999 &&
     tanla.founded_source === "https://www.tanla.com/lbs-trust-imperative" &&
-    fileFlags(tanla).page === 0 &&
-    fileFlags(tanla).marks === 0 &&
+    fileFlags(tanla).page === 20 &&
+    fileFlags(tanla).marks === 20 &&
     fileFlags(tanla).dpa === 0 &&
     fileFlags(tanla).subprocessors === 0 &&
     fileFlags(tanla).years === 20 &&
-    fileScore(fileFlags(tanla)) === 20 &&
-    ruleOn(fileIndexHtml(tanla))[0] === false &&
+    fileScore(fileFlags(tanla)) === 60 &&
+    ruleOn(fileIndexHtml(tanla))[0] === true &&
     ruleOn(fileIndexHtml(tanla))[4] === true,
 );
 const e2b = bySlug.e2b;

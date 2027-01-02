@@ -644,7 +644,11 @@ def test_tanla_year_landed() -> None:
         "Tanla year source is first-party /lbs-trust-imperative",
     )
     check((pub.get("file") or {}).get("years") in (True, 20), "Tanla years rule prints")
-    check(pub.get("found") is False, "Tanla Official page stays open")
+    check(pub.get("found") is True, "Tanla Official page is on file")
+    check(
+        pub.get("trust_url") == "https://tanla.com/trust-center",
+        "Tanla Official page is the trust center",
+    )
     html = (ROOT / "site" / "c" / "tanla-platforms.html").read_text(encoding="utf-8")
     check("founded · 1999" in html, "Tanla dossier prints 1999")
     check("https://www.tanla.com/lbs-trust-imperative" in html, "Tanla dossier cites year source")
