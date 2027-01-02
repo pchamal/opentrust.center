@@ -2307,7 +2307,11 @@ def main() -> int:
         == "https://www.ai-media.tv/privacy-policy/",
         "ai-media privacy is first-party HTML",
     )
-    check(by_pub["ai-media"].get("found") is False, "ai-media Vanta portal is not Official page")
+    check(by_pub["ai-media"].get("found") is True, "ai-media Official page is on file")
+    check(
+        by_pub["ai-media"].get("trust_url") == "https://trust.ai-media.tv",
+        "ai-media Official page is the trust host",
+    )
     check(
         ((by_pub["ordway"].get("instruments") or {}).get("privacy") or {}).get("url")
         == "https://ordwaylabs.com/privacy/",
@@ -4933,7 +4937,11 @@ def main() -> int:
     )
     dispatch_html = (ROOT / "site" / "c" / "dispatch.html").read_text(encoding="utf-8")
     check("<h1>Dispatch Integration</h1>" in dispatch_html, "dispatch dossier is its own file")
-    check("Official page · not on file" in dispatch_html, "dispatch Official page stays open")
+    check("Official page on file." in dispatch_html, "dispatch Official page is on file")
+    check(
+        "https://dispatchintegration.com/trust-center" in dispatch_html,
+        "dispatch dossier cites the trust center",
+    )
     check("https://dispatchintegration.com/" in dispatch_html, "dispatch dossier cites the homepage")
 
     # This cut: Lob names Encompass Elements on its sub-processor list

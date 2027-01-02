@@ -33520,22 +33520,26 @@
       "name": "GE Vernova",
       "slug": "ge-vernova",
       "domain": "gevernova.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.gevernova.com/security",
+      "final_url": "https://www.gevernova.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-sp500-software",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.gevernova.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -35889,22 +35893,31 @@
       "name": "Hebbia",
       "slug": "hebbia",
       "domain": "hebbia.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.hebbia.com/security",
+      "final_url": "https://www.hebbia.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://www.aiworld.lat/forbes-50.html",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001, ISO 42001.",
       "list": "forbes-ai-50-2025",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "ISO 42001"
+      ],
+      "links": {
+        "security": "https://www.hebbia.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 46,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 26
+        }
       }
     },
     {
@@ -38722,22 +38735,29 @@
       "name": "Qoria",
       "slug": "qoria",
       "domain": "qoria.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://qoria.com/trust",
+      "final_url": "https://qoria.com/trust",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://companiesmarketcap.com/software/largest-software-companies-by-market-cap/",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type I.",
       "list": "companiesmarketcap-software",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type I"
+      ],
+      "links": {
+        "trust": "https://qoria.com/trust"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 24,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 4
+        }
       }
     },
     {
@@ -39370,22 +39390,26 @@
       "name": "SoundHound AI",
       "slug": "soundhound-ai",
       "domain": "soundhound.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.soundhound.com/trust-center",
+      "final_url": "https://www.soundhound.com/trust-center",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://companiesmarketcap.com/software/largest-software-companies-by-market-cap/",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "companiesmarketcap-software",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.soundhound.com/trust-center"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -39425,22 +39449,30 @@
       "name": "Temenos",
       "slug": "temenos",
       "domain": "temenos.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.temenos.com/innovation/platform/security/",
+      "final_url": "https://www.temenos.com/innovation/platform/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://companiesmarketcap.com/software/largest-software-companies-by-market-cap/",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2, ISO 27001.",
       "list": "companiesmarketcap-software",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2",
+        "ISO 27001"
+      ],
+      "links": {
+        "security": "https://www.temenos.com/innovation/platform/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 34,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 14
+        }
       }
     },
     {
@@ -40504,23 +40536,27 @@
       "name": "Chai Discovery",
       "slug": "chai-discovery",
       "domain": "chaidiscovery.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.chaidiscovery.com",
+      "final_url": "https://trust.chaidiscovery.com",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.forbes.com/lists/ai50/",
       "source_url": "https://www.forbes.com/lists/ai50/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "forbes-ai-50-2026",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.chaidiscovery.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "forbes-ai-50-2026"
@@ -40630,23 +40666,27 @@
       "name": "Genspark.ai",
       "slug": "genspark-ai",
       "domain": "genspark.ai",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.genspark.ai",
+      "final_url": "https://trust.genspark.ai",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.forbes.com/lists/ai50/",
       "source_url": "https://www.forbes.com/lists/ai50/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "forbes-ai-50-2026",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.genspark.ai"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "forbes-ai-50-2026"
@@ -40764,23 +40804,27 @@
       "name": "Listen Labs",
       "slug": "listen-labs",
       "domain": "listenlabs.ai",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.listenlabs.ai",
+      "final_url": "https://trust.listenlabs.ai",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.forbes.com/lists/ai50/",
       "source_url": "https://www.forbes.com/lists/ai50/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "forbes-ai-50-2026",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.listenlabs.ai"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "forbes-ai-50-2026"
@@ -41223,23 +41267,27 @@
       "name": "Latent Health",
       "slug": "latent-health",
       "domain": "latenthealth.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://security.latenthealth.com",
+      "final_url": "https://security.latenthealth.com",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.forbes.com/sites/sofiachierchio/2026/04/16/the-ai-50-brink-list/",
       "source_url": "https://www.forbes.com/sites/sofiachierchio/2026/04/16/the-ai-50-brink-list/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "forbes-ai-50-brink-2026",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://security.latenthealth.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "forbes-ai-50-brink-2026"
@@ -41669,23 +41717,27 @@
       "name": "LlamaIndex",
       "slug": "llamaindex",
       "domain": "llamaindex.ai",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://security.llamaindex.ai",
+      "final_url": "https://security.llamaindex.ai",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "source_url": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "cb-insights-ai-100-2026",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://security.llamaindex.ai"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "cb-insights-ai-100-2026"
@@ -41747,23 +41799,27 @@
       "name": "Elicit",
       "slug": "elicit",
       "domain": "elicit.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.elicit.com",
+      "final_url": "https://trust.elicit.com",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "source_url": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "cb-insights-ai-100-2026",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.elicit.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "cb-insights-ai-100-2026"
@@ -41991,23 +42047,27 @@
       "name": "Liquid",
       "slug": "liquid",
       "domain": "liquid.ai",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.liquid.ai",
+      "final_url": "https://trust.liquid.ai",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://openrouter.ai/api/v1/providers",
       "source_url": "https://openrouter.ai/api/v1/providers",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "openrouter",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.liquid.ai"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "openrouter-provider"
@@ -42051,23 +42111,27 @@
       "name": "Inception",
       "slug": "inception",
       "domain": "inceptionlabs.ai",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.inceptionlabs.ai",
+      "final_url": "https://trust.inceptionlabs.ai",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://openrouter.ai/api/v1/providers",
       "source_url": "https://openrouter.ai/api/v1/providers",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "openrouter",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.inceptionlabs.ai"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "openrouter-provider"
@@ -42538,24 +42602,28 @@
       "name": "Arcee AI",
       "slug": "arcee-ai",
       "domain": "arcee.ai",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.arcee.ai",
+      "final_url": "https://trust.arcee.ai",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://openrouter.ai/api/v1/providers",
       "source_url": "https://openrouter.ai/api/v1/providers",
       "official_url": "https://www.arcee.ai/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "openrouter-provider",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.arcee.ai"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "openrouter-provider"
@@ -42566,24 +42634,27 @@
       "name": "Assort Health",
       "slug": "assort-health",
       "domain": "assorthealth.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.assorthealth.com",
+      "final_url": "https://trust.assorthealth.com",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "source_url": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "official_url": "https://www.assorthealth.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "cb-insights-ai-100-2026",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.assorthealth.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 1,
-        "tier": "silent",
+        "score": 21,
+        "tier": "thin",
         "factors": {
+          "portal": 20,
           "longevity": 1
         }
       },
@@ -43000,24 +43071,28 @@
       "name": "CuspAI",
       "slug": "cuspai",
       "domain": "cusp.ai",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://compliance.cusp.ai",
+      "final_url": "https://compliance.cusp.ai",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "source_url": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "official_url": "https://cusp.ai/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "cb-insights-ai-100-2026",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://compliance.cusp.ai"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "cb-insights-ai-100-2026"
@@ -43143,24 +43218,28 @@
       "name": "depthfirst",
       "slug": "depthfirst",
       "domain": "depthfirst.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.depthfirst.com",
+      "final_url": "https://trust.depthfirst.com",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "source_url": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "official_url": "https://depthfirst.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "cb-insights-ai-100-2026",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.depthfirst.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "cb-insights-ai-100-2026"
@@ -43662,24 +43741,28 @@
       "name": "Layer Health",
       "slug": "layer-health",
       "domain": "layerhealth.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.layerhealth.com",
+      "final_url": "https://trust.layerhealth.com",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "source_url": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "official_url": "https://www.layerhealth.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "cb-insights-ai-100-2026",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.layerhealth.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "cb-insights-ai-100-2026"
@@ -43877,24 +43960,28 @@
       "name": "Maisa AI",
       "slug": "maisa-ai",
       "domain": "maisa.ai",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.maisa.ai",
+      "final_url": "https://trust.maisa.ai",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "source_url": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "official_url": "https://maisa.ai/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "cb-insights-ai-100-2026",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.maisa.ai"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "cb-insights-ai-100-2026"
@@ -44027,24 +44114,28 @@
       "name": "Netic",
       "slug": "netic",
       "domain": "netic.ai",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.netic.ai",
+      "final_url": "https://trust.netic.ai",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "source_url": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "official_url": "https://www.netic.ai/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "cb-insights-ai-100-2026",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.netic.ai"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "cb-insights-ai-100-2026"
@@ -44612,24 +44703,28 @@
       "name": "Rhino Federated Computing",
       "slug": "rhino-federated-computing",
       "domain": "rhinofcp.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.rhinofcp.com",
+      "final_url": "https://trust.rhinofcp.com",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "source_url": "https://www.cbinsights.com/research/report/artificial-intelligence-top-startups-2026/",
       "official_url": "https://www.rhinofcp.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "cb-insights-ai-100-2026",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.rhinofcp.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "cb-insights-ai-100-2026"
@@ -44990,24 +45085,28 @@
       "name": "Tenstorrent",
       "slug": "tenstorrent",
       "domain": "tenstorrent.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.tenstorrent.com",
+      "final_url": "https://trust.tenstorrent.com",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://openrouter.ai/api/v1/providers",
       "source_url": "https://openrouter.ai/api/v1/providers",
       "official_url": "https://tenstorrent.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "openrouter-provider",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.tenstorrent.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       },
       "aiti_lists": [
         "openrouter-provider"
@@ -48048,22 +48147,26 @@
       "name": "Casebook PBC",
       "slug": "casebook-pbc",
       "domain": "casebook.net",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.casebook.net",
+      "final_url": "https://trust.casebook.net",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_the_United_States",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-us",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.casebook.net"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -49689,22 +49792,29 @@
       "name": "Enigma Technologies",
       "slug": "enigma-technologies",
       "domain": "enigma.io",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.enigma.com/legal/security",
+      "final_url": "https://www.enigma.com/legal/security",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_the_United_States",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II.",
       "list": "wikipedia-software-us",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II"
+      ],
+      "links": {
+        "security": "https://www.enigma.com/legal/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -50451,22 +50561,29 @@
       "name": "Fishbowl Inventory",
       "slug": "fishbowl-inventory",
       "domain": "fishbowlinventory.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.fishbowl.ai/security",
+      "final_url": "https://www.fishbowl.ai/security",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_the_United_States",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II.",
       "list": "wikipedia-software-us",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II"
+      ],
+      "links": {
+        "security": "https://www.fishbowl.ai/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -50474,22 +50591,29 @@
       "name": "Flowhub",
       "slug": "flowhub",
       "domain": "flowhub.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.flowhub.com/trust",
+      "final_url": "https://www.flowhub.com/trust",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_the_United_States",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type I.",
       "list": "wikipedia-software-us",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type I"
+      ],
+      "links": {
+        "trust": "https://www.flowhub.com/trust"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 24,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 4
+        }
       }
     },
     {
@@ -51147,22 +51271,26 @@
       "name": "Hiveage",
       "slug": "hiveage",
       "domain": "hiveage.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.hiveage.com/security/",
+      "final_url": "https://www.hiveage.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_the_United_States",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-us",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.hiveage.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -51846,22 +51974,26 @@
       "name": "Huwise",
       "slug": "huwise",
       "domain": "huwise.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.huwise.com/en/security/",
+      "final_url": "https://www.huwise.com/en/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_the_United_States",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-us",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.huwise.com/en/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -52386,22 +52518,26 @@
       "name": "Jaggaer",
       "slug": "jaggaer",
       "domain": "jaggaer.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.jaggaer.com",
+      "final_url": "https://trust.jaggaer.com",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_the_United_States",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-us",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.jaggaer.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -56112,22 +56248,29 @@
       "name": "Group-IB",
       "slug": "group-ib",
       "domain": "group-ib.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.group-ib.com/resources/certificates/",
+      "final_url": "https://www.group-ib.com/resources/certificates/",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Computer_security_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
       "list": "wikipedia-computer-security-companies",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "trust": "https://www.group-ib.com/resources/certificates/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -58616,22 +58759,26 @@
       "name": "Jobvite",
       "slug": "jobvite",
       "domain": "jobvite.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.jobvite.com/security",
+      "final_url": "https://www.jobvite.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Cloud_computing_providers",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-cloud-computing-providers",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.jobvite.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -58868,22 +59015,33 @@
       "name": "MuleSoft",
       "slug": "mulesoft",
       "domain": "mulesoft.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.mulesoft.com/trust-center",
+      "final_url": "https://www.mulesoft.com/trust-center",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Cloud_computing_providers",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2, SOC 1, ISO 27001, HIPAA, PCI DSS.",
       "list": "wikipedia-cloud-computing-providers",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2",
+        "SOC 1",
+        "ISO 27001",
+        "HIPAA",
+        "PCI DSS"
+      ],
+      "links": {
+        "trust": "https://www.mulesoft.com/trust-center"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 52,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 32
+        }
       }
     },
     {
@@ -59271,22 +59429,26 @@
       "name": "OrionVM",
       "slug": "orionvm",
       "domain": "orionvm.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.orionvm.com/security/",
+      "final_url": "https://www.orionvm.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Cloud_computing_providers",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-cloud-computing-providers",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.orionvm.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -59700,22 +59862,26 @@
       "name": "Snappii",
       "slug": "snappii",
       "domain": "snappii.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.snappii.com/security.aspx",
+      "final_url": "https://www.snappii.com/security.aspx",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Cloud_computing_providers",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-cloud-computing-providers",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.snappii.com/security.aspx"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -59769,22 +59935,29 @@
       "name": "RightScale",
       "slug": "rightscale",
       "domain": "rightscale.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://docs.rightscale.com/security/rightscale_security_program.html",
+      "final_url": "https://docs.rightscale.com/security/rightscale_security_program.html",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Cloud_computing_providers",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II.",
       "list": "wikipedia-cloud-computing-providers",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II"
+      ],
+      "links": {
+        "security": "https://docs.rightscale.com/security/rightscale_security_program.html"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -60217,22 +60390,26 @@
       "name": "Yottaa",
       "slug": "yottaa",
       "domain": "yottaa.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.yottaa.com/security-policy/",
+      "final_url": "https://www.yottaa.com/security-policy/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Cloud_computing_providers",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-cloud-computing-providers",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.yottaa.com/security-policy/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -60286,22 +60463,26 @@
       "name": "Xactly Corporation",
       "slug": "xactly-corporation",
       "domain": "xactlycorp.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.xactlycorp.com/security/",
+      "final_url": "https://trust.xactlycorp.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Cloud_computing_providers",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-cloud-computing-providers",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://trust.xactlycorp.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -61334,22 +61515,26 @@
       "name": "Showcase Workshop",
       "slug": "showcase-workshop",
       "domain": "showcaseworkshop.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.showcaseworkshop.com/security",
+      "final_url": "https://www.showcaseworkshop.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Cloud_applications",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-cloud-applications",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.showcaseworkshop.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -61357,22 +61542,26 @@
       "name": "ZipBooks",
       "slug": "zipbooks",
       "domain": "zipbooks.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://zipbooks.com/security",
+      "final_url": "https://zipbooks.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Cloud_applications",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-cloud-applications",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://zipbooks.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -61380,22 +61569,29 @@
       "name": "Phorest",
       "slug": "phorest",
       "domain": "phorest.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.phorest.com/security/",
+      "final_url": "https://www.phorest.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Cloud_applications",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: HIPAA.",
       "list": "wikipedia-cloud-applications",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "HIPAA"
+      ],
+      "links": {
+        "security": "https://www.phorest.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 26,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 6
+        }
       }
     },
     {
@@ -62026,22 +62222,26 @@
       "name": "Invoice2go",
       "slug": "invoice2go",
       "domain": "invoice.2go.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://invoice.2go.com/security/",
+      "final_url": "https://invoice.2go.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Business_software_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-business-software-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://invoice.2go.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -62351,22 +62551,26 @@
       "name": "MYOB",
       "slug": "myob",
       "domain": "myob.com.au",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.myob.com/au/legal/commitment",
+      "final_url": "https://www.myob.com/au/legal/commitment",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Business_software_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-business-software-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.myob.com/au/legal/commitment"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -62374,22 +62578,29 @@
       "name": "Plotly",
       "slug": "plotly",
       "domain": "plot.ly",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://plotly.com/security/",
+      "final_url": "https://plotly.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Business_software_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type I.",
       "list": "wikipedia-business-software-companies",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type I"
+      ],
+      "links": {
+        "security": "https://plotly.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 24,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 4
+        }
       }
     },
     {
@@ -62512,22 +62723,26 @@
       "name": "Quid Inc.",
       "slug": "quid-inc",
       "domain": "quid.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.quid.com/security",
+      "final_url": "https://www.quid.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Business_software_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-business-software-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.quid.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -62719,22 +62934,26 @@
       "name": "Unit4",
       "slug": "unit4",
       "domain": "unit4.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.unit4.com",
+      "final_url": "https://trust.unit4.com",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Business_software_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-business-software-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.unit4.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -63897,22 +64116,26 @@
       "name": "Mind CTI",
       "slug": "mind-cti",
       "domain": "mindcti.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://mindcti.com/company/compliance/",
+      "final_url": "https://mindcti.com/company/compliance/",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Israel",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-israel",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://mindcti.com/company/compliance/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -64206,22 +64429,26 @@
       "name": "Personyze",
       "slug": "personyze",
       "domain": "personyze.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.personyze.com/security",
+      "final_url": "https://www.personyze.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Israel",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-israel",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.personyze.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -65231,22 +65458,29 @@
       "name": "I2 Group",
       "slug": "i2-group",
       "domain": "i2group.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://i2group.com/trust",
+      "final_url": "https://i2group.com/trust",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_the_United_Kingdom",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2.",
       "list": "wikipedia-software-companies-uk",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2"
+      ],
+      "links": {
+        "trust": "https://i2group.com/trust"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 24,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 4
+        }
       }
     },
     {
@@ -65323,22 +65557,26 @@
       "name": "XM Cyber",
       "slug": "xm-cyber",
       "domain": "xmcyber.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://xmcyber.com/security-compliance-and-privacy",
+      "final_url": "https://xmcyber.com/security-compliance-and-privacy",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Israel",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-israel",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://xmcyber.com/security-compliance-and-privacy"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -66123,22 +66361,26 @@
       "name": "VideoScribe",
       "slug": "videoscribe",
       "domain": "videoscribe.co",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.videoscribe.co/en/security/",
+      "final_url": "https://www.videoscribe.co/en/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_the_United_Kingdom",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-uk",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.videoscribe.co/en/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -66789,22 +67031,30 @@
       "name": "Jatheon Technologies",
       "slug": "jatheon-technologies",
       "domain": "jatheon.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://jatheon.com/security/",
+      "final_url": "https://jatheon.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Canada",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001.",
       "list": "wikipedia-software-companies-canada",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ],
+      "links": {
+        "security": "https://jatheon.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 40,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 20
+        }
       }
     },
     {
@@ -66858,22 +67108,30 @@
       "name": "Kira Talent",
       "slug": "kira-talent",
       "domain": "kiratalent.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.kiratalent.com/security-policy/",
+      "final_url": "https://www.kiratalent.com/security-policy/",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Canada",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, Cyber Essentials.",
       "list": "wikipedia-software-companies-canada",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "Cyber Essentials"
+      ],
+      "links": {
+        "security": "https://www.kiratalent.com/security-policy/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 34,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 14
+        }
       }
     },
     {
@@ -66974,22 +67232,26 @@
       "name": "Klipfolio Inc.",
       "slug": "klipfolio-inc",
       "domain": "klipfolio.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.klipfolio.com/legal/security",
+      "final_url": "https://www.klipfolio.com/legal/security",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Canada",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-canada",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.klipfolio.com/legal/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -67316,22 +67578,26 @@
       "name": "Sangoma Technologies Corporation",
       "slug": "sangoma-technologies-corporation",
       "domain": "sangoma.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://sangoma.com/security/",
+      "final_url": "https://sangoma.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Canada",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-canada",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://sangoma.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -68677,22 +68943,26 @@
       "name": "RhodeCode",
       "slug": "rhodecode",
       "domain": "rhodecode.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://rhodecode.com/trust/",
+      "final_url": "https://rhodecode.com/trust/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Germany",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-germany",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://rhodecode.com/trust/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -68902,22 +69172,26 @@
       "name": "RIB Software",
       "slug": "rib-software",
       "domain": "rib-software.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.rib-software.com/en/security-vulnerabilities",
+      "final_url": "https://www.rib-software.com/en/security-vulnerabilities",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Germany",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-germany",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.rib-software.com/en/security-vulnerabilities"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -69041,22 +69315,29 @@
       "name": "PTV Group",
       "slug": "ptv-group",
       "domain": "ptvgroup.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.ptvgroup.com/en/trust-center",
+      "final_url": "https://www.ptvgroup.com/en/trust-center",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Germany",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
       "list": "wikipedia-software-companies-germany",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "trust": "https://www.ptvgroup.com/en/trust-center"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -70857,22 +71138,26 @@
       "name": "Exact",
       "slug": "exact",
       "domain": "exact.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.exact.com/trust",
+      "final_url": "https://www.exact.com/trust",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_the_Netherlands",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-netherlands",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.exact.com/trust"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -72411,22 +72696,30 @@
       "name": "Valamis",
       "slug": "valamis",
       "domain": "valamis.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.valamis.com/security",
+      "final_url": "https://www.valamis.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Finland",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001.",
       "list": "wikipedia-software-companies-finland",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ],
+      "links": {
+        "security": "https://www.valamis.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 40,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 20
+        }
       }
     },
     {
@@ -72589,22 +72882,26 @@
       "name": "Visma",
       "slug": "visma",
       "domain": "visma.no",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.visma.com/trust-centre",
+      "final_url": "https://www.visma.com/trust-centre",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Norway",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-norway",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.visma.com/trust-centre"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -72692,22 +72989,26 @@
       "name": "Scala",
       "slug": "scala",
       "domain": "scala.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.scala.com/ixm-platform/security-and-compliance",
+      "final_url": "https://www.scala.com/ixm-platform/security-and-compliance",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Norway",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-norway",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.scala.com/ixm-platform/security-and-compliance"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -73356,22 +73657,31 @@
       "name": "Tradeshift",
       "slug": "tradeshift",
       "domain": "tradeshift.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://tradeshift.com/security/",
+      "final_url": "https://tradeshift.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Denmark",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, SOC 1 Type II, PCI DSS.",
       "list": "wikipedia-software-companies-denmark",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "SOC 1 Type II",
+        "PCI DSS"
+      ],
+      "links": {
+        "security": "https://tradeshift.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 46,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 26
+        }
       }
     },
     {
@@ -73734,22 +74044,26 @@
       "name": "Pushpay",
       "slug": "pushpay",
       "domain": "pushpay.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://pushpay.com/security/",
+      "final_url": "https://pushpay.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_New_Zealand",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-new-zealand",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://pushpay.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -73859,22 +74173,26 @@
       "name": "Unleashed Software",
       "slug": "unleashed-software",
       "domain": "unleashedsoftware.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.unleashedsoftware.com/security",
+      "final_url": "https://www.unleashedsoftware.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_New_Zealand",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-new-zealand",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.unleashedsoftware.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -75840,22 +76158,26 @@
       "name": "Kdan Mobile",
       "slug": "kdan-mobile",
       "domain": "kdan.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.kdan.com/security",
+      "final_url": "https://www.kdan.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Taiwan",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-taiwan",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.kdan.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -75932,22 +76254,26 @@
       "name": "Stefanini IT Solutions",
       "slug": "stefanini-it-solutions",
       "domain": "stefanini.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.stefanini.com/en-US/",
+      "final_url": "https://trust.stefanini.com/en-US/",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Brazil",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-brazil",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.stefanini.com/en-US/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -77328,22 +77654,26 @@
       "name": "Kingdee",
       "slug": "kingdee",
       "domain": "kingdee.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.kingdee.com/trust",
+      "final_url": "https://www.kingdee.com/trust",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_China",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-china",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.kingdee.com/trust"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -77687,24 +78017,30 @@
       "name": "Tanla Platforms",
       "slug": "tanla-platforms",
       "domain": "tanla.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://tanla.com/trust-center",
+      "final_url": "https://tanla.com/trust-center",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_India",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001.",
       "list": "wikipedia-software-companies-india",
-      "certs": [],
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ],
       "links": {
-        "privacy": "https://www.tanla.com/privacy-policy"
+        "privacy": "https://www.tanla.com/privacy-policy",
+        "trust": "https://tanla.com/trust-center"
       },
       "subprocessors": [],
       "disclosure": {
-        "score": 16,
-        "tier": "silent",
+        "score": 56,
+        "tier": "on-file",
         "factors": {
+          "portal": 20,
+          "marks": 20,
           "privacy": 6,
           "longevity": 10
         }
@@ -78144,22 +78480,29 @@
       "name": "Gurtam",
       "slug": "gurtam",
       "domain": "gurtam.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://gurtam.com/security",
+      "final_url": "https://gurtam.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_Lithuania",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
       "list": "wikipedia-software-companies-lithuania",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "security": "https://gurtam.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -78558,22 +78901,26 @@
       "name": "UbiCare",
       "slug": "ubicare",
       "domain": "ubicare.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://ubicare.com/security-statement",
+      "final_url": "https://ubicare.com/security-statement",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Health_care_software_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-healthcare-software-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://ubicare.com/security-statement"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -79831,22 +80178,26 @@
       "name": "SimCorp",
       "slug": "simcorp",
       "domain": "simcorp.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.simcorp.com/trust-center",
+      "final_url": "https://www.simcorp.com/trust-center",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Financial_software_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-financial-software-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.simcorp.com/trust-center"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -80636,22 +80987,26 @@
       "name": "Erply",
       "slug": "erply",
       "domain": "erply.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://erply.com/security-policy",
+      "final_url": "https://erply.com/security-policy",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Point_of_sale_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-point-of-sale-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://erply.com/security-policy"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -83210,22 +83565,26 @@
       "name": "Signify N.V.",
       "slug": "signify-n-v",
       "domain": "signify.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.signify.com/global/product-security",
+      "final_url": "https://www.signify.com/global/product-security",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Internet_of_things_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-iot-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.signify.com/global/product-security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -89081,22 +89440,26 @@
       "name": "Kallithea",
       "slug": "kallithea",
       "domain": "kallithea-scm.org",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://kallithea-scm.org/security/",
+      "final_url": "https://kallithea-scm.org/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Project_management_software",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-project-management-software",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://kallithea-scm.org/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -89418,22 +89781,30 @@
       "name": "Mindomo",
       "slug": "mindomo",
       "domain": "mindomo.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.mindomo.com/security/",
+      "final_url": "https://www.mindomo.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Project_management_software",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001, ISO 27701.",
       "list": "wikipedia-project-management-software",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001",
+        "ISO 27701"
+      ],
+      "links": {
+        "security": "https://www.mindomo.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 36,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 16
+        }
       }
     },
     {
@@ -89579,22 +89950,26 @@
       "name": "Tuleap",
       "slug": "tuleap",
       "domain": "tuleap.org",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.tuleap.com/security/",
+      "final_url": "https://www.tuleap.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Project_management_software",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-project-management-software",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.tuleap.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -90890,22 +91265,26 @@
       "name": "MindMeister",
       "slug": "mindmeister",
       "domain": "mindmeister.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.mindmeister.com/pages/security",
+      "final_url": "https://www.mindmeister.com/pages/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Collaborative_software",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-collaborative-software",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.mindmeister.com/pages/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -93402,22 +93781,29 @@
       "name": "GoCardless",
       "slug": "gocardless",
       "domain": "gocardless.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://gocardless.com/security",
+      "final_url": "https://gocardless.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Financial_technology_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
       "list": "wikipedia-financial-technology-companies",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "security": "https://gocardless.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -93521,22 +93907,26 @@
       "name": "Envestnet",
       "slug": "envestnet",
       "domain": "envestnet.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.envestnet.com/en-US/",
+      "final_url": "https://trust.envestnet.com/en-US/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Financial_technology_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-financial-technology-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.envestnet.com/en-US/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -93686,22 +94076,26 @@
       "name": "GreenSky",
       "slug": "greensky",
       "domain": "greenskycredit.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.greensky.com/security",
+      "final_url": "https://www.greensky.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Financial_technology_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-financial-technology-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.greensky.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -93893,22 +94287,26 @@
       "name": "Paxos",
       "slug": "paxos",
       "domain": "paxos.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.paxos.com/platform/security",
+      "final_url": "https://www.paxos.com/platform/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Financial_technology_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-financial-technology-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.paxos.com/platform/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -95236,22 +95634,26 @@
       "name": "Prosus",
       "slug": "prosus",
       "domain": "prosus.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.prosus.com/site-services/cyber-security",
+      "final_url": "https://www.prosus.com/site-services/cyber-security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Financial_technology_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-financial-technology-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.prosus.com/site-services/cyber-security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -95780,22 +96182,26 @@
       "name": "Wealthfront",
       "slug": "wealthfront",
       "domain": "wealthfront.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.wealthfront.com/security",
+      "final_url": "https://www.wealthfront.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Financial_technology_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-financial-technology-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.wealthfront.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -101253,22 +101659,25 @@
       "name": "CI Hub GmbH",
       "slug": "ci-hub",
       "domain": "ci-hub.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.ci-hub.com",
+      "final_url": "https://trust.ci-hub.com",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://www.smartsheet.com/legal/subprocessors",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "named-processor-gap",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.ci-hub.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 4,
-        "tier": "silent",
+        "score": 24,
+        "tier": "thin",
         "factors": {
+          "portal": 20,
           "longevity": 4
         }
       },
@@ -108055,22 +108464,26 @@
       "name": "RoboForm",
       "slug": "roboform",
       "domain": "roboform.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.roboform.com/security",
+      "final_url": "https://www.roboform.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Password_managers",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-password-managers",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.roboform.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -109335,22 +109748,26 @@
       "name": "Tarsnap",
       "slug": "tarsnap",
       "domain": "tarsnap.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.tarsnap.com/security",
+      "final_url": "https://www.tarsnap.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Backup_software",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-backup-software",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.tarsnap.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -109828,22 +110245,26 @@
       "name": "IdeaScale",
       "slug": "ideascale",
       "domain": "ideascale.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://ideascale.com/security-compliance/",
+      "final_url": "https://ideascale.com/security-compliance/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_based_in_the_San_Francisco_Bay_Area",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-sf-bay-area",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://ideascale.com/security-compliance/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -111052,22 +111473,26 @@
       "name": "Webtrends",
       "slug": "webtrends",
       "domain": "webtrends.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.webtrends.com/legal/security-statement/",
+      "final_url": "https://www.webtrends.com/legal/security-statement/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Web_analytics",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-web-analytics",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.webtrends.com/legal/security-statement/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -111121,22 +111546,26 @@
       "name": "Scality",
       "slug": "scality",
       "domain": "scality.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.scality.com/security",
+      "final_url": "https://www.scality.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_based_in_the_San_Francisco_Bay_Area",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-sf-bay-area",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.scality.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -111789,22 +112218,26 @@
       "name": "IPVanish",
       "slug": "ipvanish",
       "domain": "ipvanish.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.ipvanish.com/trust",
+      "final_url": "https://www.ipvanish.com/trust",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Virtual_private_network_services",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-vpn-services",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.ipvanish.com/trust"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -113850,22 +114283,26 @@
       "name": "Swiftype",
       "slug": "swiftype",
       "domain": "swiftype.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://swiftype.com/security",
+      "final_url": "https://swiftype.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Online_companies_of_the_United_States",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-online-companies-us",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://swiftype.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -114195,22 +114632,29 @@
       "name": "Consensys",
       "slug": "consensys",
       "domain": "consensys.net",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://consensys.com/security",
+      "final_url": "https://consensys.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_based_in_New_York_City",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
       "list": "wikipedia-software-nyc",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "security": "https://consensys.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -115267,22 +115711,29 @@
       "name": "Chia Network",
       "slug": "chia-network",
       "domain": "chia.net",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.chia.net/soc-2/",
+      "final_url": "https://www.chia.net/soc-2/",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_established_in_2017",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II.",
       "list": "wikipedia-tech-established-2017",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II"
+      ],
+      "links": {
+        "trust": "https://www.chia.net/soc-2/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -118444,22 +118895,29 @@
       "name": "Kinsa",
       "slug": "kinsa",
       "domain": "kinsahealth.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.kinsahealth.com/security",
+      "final_url": "https://www.kinsahealth.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_established_in_2012",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II.",
       "list": "wikipedia-tech-established-2012",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II"
+      ],
+      "links": {
+        "security": "https://www.kinsahealth.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -118536,22 +118994,29 @@
       "name": "Perspectum",
       "slug": "perspectum",
       "domain": "perspectum.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://perspectum.com/compliance-and-trust/",
+      "final_url": "https://perspectum.com/compliance-and-trust/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_established_in_2012",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
       "list": "wikipedia-tech-established-2012",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "trust": "https://perspectum.com/compliance-and-trust/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -119208,22 +119673,29 @@
       "name": "Roamler",
       "slug": "roamler",
       "domain": "roamler.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://roamler.com/security/",
+      "final_url": "https://roamler.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_established_in_2011",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
       "list": "wikipedia-tech-established-2011",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "security": "https://roamler.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -122612,22 +123084,33 @@
       "name": "Smartling",
       "slug": "smartling",
       "domain": "smartling.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.smartling.com/security",
+      "final_url": "https://www.smartling.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_established_in_2009",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2, ISO 27001, ISO 42001, HIPAA, HITRUST.",
       "list": "wikipedia-tech-established-2009",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2",
+        "ISO 27001",
+        "ISO 42001",
+        "HIPAA",
+        "HITRUST"
+      ],
+      "links": {
+        "security": "https://www.smartling.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 54,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 34
+        }
       }
     },
     {
@@ -125128,22 +125611,29 @@
       "name": "Service Objects",
       "slug": "service-objects",
       "domain": "serviceobjects.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.serviceobjects.com/security/",
+      "final_url": "https://www.serviceobjects.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_established_in_2001",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2.",
       "list": "wikipedia-tech-established-2001",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2"
+      ],
+      "links": {
+        "security": "https://www.serviceobjects.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 24,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 4
+        }
       }
     },
     {
@@ -126262,22 +126752,26 @@
       "name": "Pythian Group",
       "slug": "pythian-group",
       "domain": "pythian.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.pythian.com/trust",
+      "final_url": "https://www.pythian.com/trust",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_established_in_1997",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-tech-established-1997",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.pythian.com/trust"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -126618,22 +127112,26 @@
       "name": "Amlogic",
       "slug": "amlogic",
       "domain": "amlogic.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://security.amlogic.com",
+      "final_url": "https://security.amlogic.com",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_established_in_1995",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-tech-established-1995",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://security.amlogic.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -128242,22 +128740,26 @@
       "name": "Stepes",
       "slug": "stepes",
       "domain": "stepes.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.stepes.com/security",
+      "final_url": "https://www.stepes.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_based_in_California",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-california",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.stepes.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -129433,22 +129935,26 @@
       "name": "World Wide Technology",
       "slug": "world-wide-technology",
       "domain": "wwt.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.wwt.com/security",
+      "final_url": "https://www.wwt.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_established_in_1990",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-tech-established-1990",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.wwt.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -129502,22 +130008,26 @@
       "name": "Bloomfire",
       "slug": "bloomfire",
       "domain": "bloomfire.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://bloomfire.com/trust-center/",
+      "final_url": "https://bloomfire.com/trust-center/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_based_in_Texas",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-texas",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://bloomfire.com/trust-center/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -131394,22 +131904,26 @@
       "name": "Wellspring Worldwide",
       "slug": "wellspring-worldwide",
       "domain": "wellspring.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.wellspring.com",
+      "final_url": "https://trust.wellspring.com",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_based_in_Colorado",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-colorado",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.wellspring.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -135055,22 +135569,30 @@
       "name": "PandaDoc",
       "slug": "pandadoc",
       "domain": "pandadoc.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.pandadoc.com/security/",
+      "final_url": "https://www.pandadoc.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://www.nylas.com/security/subprocessors/",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, HIPAA.",
       "list": "named-processor-gap",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "HIPAA"
+      ],
+      "links": {
+        "security": "https://www.pandadoc.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 36,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 16
+        }
       }
     },
     {
@@ -135646,24 +136168,26 @@
       "name": "Ai-Media",
       "slug": "ai-media",
       "domain": "ai-media.tv",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.ai-media.tv",
+      "final_url": "https://trust.ai-media.tv",
       "vendor": "unknown",
       "title": "",
       "probed": 1,
       "source": "https://www.linkedin.com/legal/l/customer-subprocessors",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "named-processor-gap",
       "certs": [],
       "links": {
-        "privacy": "https://www.ai-media.tv/privacy-policy/"
+        "privacy": "https://www.ai-media.tv/privacy-policy/",
+        "trust": "https://trust.ai-media.tv"
       },
       "subprocessors": [],
       "disclosure": {
-        "score": 6,
-        "tier": "silent",
+        "score": 26,
+        "tier": "thin",
         "factors": {
+          "portal": 20,
           "privacy": 6
         }
       },
@@ -135857,24 +136381,26 @@
       "name": "GMI Cloud",
       "slug": "gmi-cloud",
       "domain": "gmicloud.ai",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.gmicloud.ai",
+      "final_url": "https://trust.gmicloud.ai",
       "vendor": "unknown",
       "title": "",
       "probed": 2,
       "source": "https://trust.fireworks.ai/subprocessors",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "named-processor-gap",
       "certs": [],
       "links": {
-        "privacy": "https://www.gmicloud.ai/en/privacy-policy"
+        "privacy": "https://www.gmicloud.ai/en/privacy-policy",
+        "trust": "https://trust.gmicloud.ai"
       },
       "subprocessors": [],
       "disclosure": {
-        "score": 6,
-        "tier": "silent",
+        "score": 26,
+        "tier": "thin",
         "factors": {
+          "portal": 20,
           "privacy": 6
         }
       },
@@ -141899,22 +142425,26 @@
       "name": "Vaisala",
       "slug": "vaisala",
       "domain": "vaisala.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.vaisala.com/en/information-security",
+      "final_url": "https://www.vaisala.com/en/information-security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_established_in_1936",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-tech-established-1936",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.vaisala.com/en/information-security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -146042,22 +146572,26 @@
       "name": "Hiver",
       "slug": "hiver",
       "domain": "grexit.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trustcenter.hiverhq.com/compliance",
+      "final_url": "https://trustcenter.hiverhq.com/compliance",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_of_India",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-india",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trustcenter.hiverhq.com/compliance"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -148062,22 +148596,26 @@
       "name": "Be quiet!",
       "slug": "be-quiet",
       "domain": "bequiet.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.bequiet.com/en-us/pages/security",
+      "final_url": "https://www.bequiet.com/en-us/pages/security",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Computer_hardware_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-computer-hardware-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.bequiet.com/en-us/pages/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -156387,22 +156925,26 @@
       "name": "Vantiva",
       "slug": "vantiva",
       "domain": "vantiva.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.vantiva.com/contact/security-contact",
+      "final_url": "https://www.vantiva.com/contact/security-contact",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Mobile_phone_manufacturers",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-mobile-phone-manufacturers",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.vantiva.com/contact/security-contact"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -161805,22 +162347,26 @@
       "name": "Valve Corporation",
       "slug": "valve-corporation",
       "domain": "valvesoftware.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.valvesoftware.com/en/security",
+      "final_url": "https://www.valvesoftware.com/en/security",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Computer_hardware_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-computer-hardware-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.valvesoftware.com/en/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -163902,22 +164448,32 @@
       "name": "Immuta",
       "slug": "immuta",
       "domain": "immuta.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.immuta.com/trust",
+      "final_url": "https://www.immuta.com/trust",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://www.crn.com/news/security/the-20-coolest-identity-access-management-and-data-protection-companies-of-2023-the-security-100",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001, ISO 27701, PCI DSS.",
       "list": "crn-security-100-2023-identity",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "ISO 27701",
+        "PCI DSS"
+      ],
+      "links": {
+        "trust": "https://www.immuta.com/trust"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 54,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 34
+        }
       }
     },
     {
@@ -164922,22 +165478,26 @@
       "name": "Sharp Corporation",
       "slug": "sharp-corporation",
       "domain": "global.sharp",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "http://global.sharp/security/",
+      "final_url": "http://global.sharp/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Computer_hardware_companies",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-computer-hardware-companies",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "http://global.sharp/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -165394,22 +165954,26 @@
       "name": "Weekdone",
       "slug": "weekdone",
       "domain": "weekdone.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://weekdone.com/security",
+      "final_url": "https://weekdone.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_of_Estonia",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-tech-estonia",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://weekdone.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -165655,22 +166219,29 @@
       "name": "MapTiler",
       "slug": "maptiler",
       "domain": "maptiler.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.maptiler.com/security/",
+      "final_url": "https://www.maptiler.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_established_in_2018",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
       "list": "wikipedia-software-established-2018",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "security": "https://www.maptiler.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -166752,22 +167323,30 @@
       "name": "PingCAP",
       "slug": "pingcap",
       "domain": "pingcap.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.pingcap.com/trust-hub/",
+      "final_url": "https://www.pingcap.com/trust-hub/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_based_in_the_San_Francisco_Bay_Area",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2, PCI DSS.",
       "list": "wikipedia-software-sf-bay-area",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2",
+        "PCI DSS"
+      ],
+      "links": {
+        "trust": "https://www.pingcap.com/trust-hub/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 32,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 12
+        }
       }
     },
     {
@@ -166873,24 +167452,28 @@
       "name": "Kong",
       "slug": "kong",
       "domain": "konghq.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.konghq.com",
+      "final_url": "https://trust.konghq.com",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://addepar.com/legal/sub-processors",
       "source_url": "https://addepar.com/legal/sub-processors",
       "official_url": "https://konghq.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "named-processor-gap",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.konghq.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -166898,24 +167481,28 @@
       "name": "Visier",
       "slug": "visier",
       "domain": "visier.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.visier.com/trust/",
+      "final_url": "https://www.visier.com/trust/",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.smartrecruiters.com/legal/subprocessors/",
       "source_url": "https://www.smartrecruiters.com/legal/subprocessors/",
       "official_url": "https://visier.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "named-processor-gap",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.visier.com/trust/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -166948,24 +167535,28 @@
       "name": "Level Access",
       "slug": "level-access",
       "domain": "levelaccess.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.levelaccess.com",
+      "final_url": "https://trust.levelaccess.com",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://contentsquare.com/privacy-center/subprocessors/",
       "source_url": "https://contentsquare.com/privacy-center/subprocessors/",
       "official_url": "https://levelaccess.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "named-processor-gap",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.levelaccess.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -166973,24 +167564,28 @@
       "name": "Fathom Analytics",
       "slug": "fathom-analytics",
       "domain": "usefathom.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://usefathom.com/legal/security",
+      "final_url": "https://usefathom.com/legal/security",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://compliance.apideck.com/subprocessors",
       "source_url": "https://compliance.apideck.com/subprocessors",
       "official_url": "https://usefathom.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "named-processor-gap",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://usefathom.com/legal/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -166998,24 +167593,28 @@
       "name": "Maxio",
       "slug": "maxio",
       "domain": "maxio.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.maxio.com",
+      "final_url": "https://trust.maxio.com",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.jasper.ai/legal/sub-processors",
       "source_url": "https://www.jasper.ai/legal/sub-processors",
       "official_url": "https://maxio.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "named-processor-gap",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.maxio.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -167023,24 +167622,28 @@
       "name": "Joveo",
       "slug": "joveo",
       "domain": "joveo.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.joveo.com",
+      "final_url": "https://trust.joveo.com",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.smartrecruiters.com/legal/subprocessors/",
       "source_url": "https://www.smartrecruiters.com/legal/subprocessors/",
       "official_url": "https://joveo.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "named-processor-gap",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.joveo.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -167231,24 +167834,28 @@
       "name": "Regula",
       "slug": "regula",
       "domain": "regulaforensics.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.regulaforensics.com",
+      "final_url": "https://trust.regulaforensics.com",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://datazoo.com/policy/data-sub-processor-list",
       "source_url": "https://datazoo.com/policy/data-sub-processor-list",
       "official_url": "https://regulaforensics.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "named-processor-gap",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.regulaforensics.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -167310,24 +167917,31 @@
       "name": "Asora",
       "slug": "asora",
       "domain": "asora.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.asora.com/trust-center",
+      "final_url": "https://www.asora.com/trust-center",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://addepar.com/legal/sub-processors",
       "source_url": "https://addepar.com/legal/sub-processors",
       "official_url": "https://asora.com/",
-      "summary": "",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
       "list": "named-processor-gap",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "trust": "https://www.asora.com/trust-center"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -167771,22 +168385,26 @@
       "name": "Jumio",
       "slug": "jumio",
       "domain": "jumio.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.jumio.com",
+      "final_url": "https://trust.jumio.com",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Identity_management_systems",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-identity-management-systems",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.jumio.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -167869,24 +168487,28 @@
       "name": "Paragon",
       "slug": "paragon",
       "domain": "useparagon.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://security.useparagon.com",
+      "final_url": "https://security.useparagon.com",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.jasper.ai/legal/sub-processors",
       "source_url": "https://www.jasper.ai/legal/sub-processors",
       "official_url": "https://useparagon.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "named-processor-gap",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://security.useparagon.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -171229,24 +171851,28 @@
       "name": "Pigeonhole Live (PigeonLab)",
       "slug": "pigeonhole-live",
       "domain": "pigeonholelive.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://pigeonholelive.com/legal/security/",
+      "final_url": "https://pigeonholelive.com/legal/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.brightcove.com/legal/services-subprocessors",
       "source_url": "https://www.brightcove.com/legal/services-subprocessors",
       "official_url": "https://pigeonholelive.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "named-processor-gap",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://pigeonholelive.com/legal/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -172994,24 +173620,28 @@
       "name": "Dispatch Integration",
       "slug": "dispatch",
       "domain": "dispatchintegration.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://dispatchintegration.com/trust-center",
+      "final_url": "https://dispatchintegration.com/trust-center",
       "vendor": "unknown",
       "title": "",
       "probed": 0,
       "source": "https://www.smartrecruiters.com/legal/subprocessors/",
       "source_url": "https://www.smartrecruiters.com/legal/subprocessors/",
       "official_url": "https://dispatchintegration.com/",
-      "summary": "",
+      "summary": "Official page on file.",
       "list": "named-processor-gap",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://dispatchintegration.com/trust-center"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -173293,22 +173923,26 @@
       "name": "Airtame",
       "slug": "airtame",
       "domain": "airtame.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.airtame.com",
+      "final_url": "https://trust.airtame.com",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://cloudsecurityalliance.org/star/registry/airtame",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "csa-star-registry",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.airtame.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -173679,22 +174313,26 @@
       "name": "FROMERICA",
       "slug": "fromerica",
       "domain": "fromerica.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.fromerica.com/trust",
+      "final_url": "https://www.fromerica.com/trust",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://cloudsecurityalliance.org/star/registry/fromerica-llc",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "csa-star-registry",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://www.fromerica.com/trust"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -174458,22 +175096,29 @@
       "name": "MASS Analytics",
       "slug": "mass-analytics",
       "domain": "mass-analytics.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://mass-analytics.com/about/security-compliance/",
+      "final_url": "https://mass-analytics.com/about/security-compliance/",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://cloudsecurityalliance.org/star/registry/mass-analytics",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
       "list": "csa-star-registry",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "security": "https://mass-analytics.com/about/security-compliance/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -174656,22 +175301,30 @@
       "name": "nference",
       "slug": "nference",
       "domain": "nference.ai",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://nference.com/trust",
+      "final_url": "https://nference.com/trust",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://cloudsecurityalliance.org/star/registry/nference",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001, HIPAA.",
       "list": "csa-star-registry",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001",
+        "HIPAA"
+      ],
+      "links": {
+        "trust": "https://nference.com/trust"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 36,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 16
+        }
       }
     },
     {
@@ -174981,22 +175634,30 @@
       "name": "Radancy",
       "slug": "radancy",
       "domain": "radancy.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.radancy.com/policy/security/",
+      "final_url": "https://www.radancy.com/policy/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://cloudsecurityalliance.org/star/registry/radancy",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, HITRUST.",
       "list": "csa-star-registry",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "HITRUST"
+      ],
+      "links": {
+        "security": "https://www.radancy.com/policy/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 38,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 18
+        }
       }
     },
     {
@@ -175356,22 +176017,30 @@
       "name": "Textio",
       "slug": "textio",
       "domain": "textio.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://textio.com/security",
+      "final_url": "https://textio.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://cloudsecurityalliance.org/star/registry/textio",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001.",
       "list": "csa-star-registry",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ],
+      "links": {
+        "security": "https://textio.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 40,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 20
+        }
       }
     },
     {
@@ -175472,22 +176141,26 @@
       "name": "Silktide",
       "slug": "silktide",
       "domain": "silktide.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://trust.silktide.com",
+      "final_url": "https://trust.silktide.com",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://cloudsecurityalliance.org/star/registry/silktide",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "csa-star-registry",
       "certs": [],
-      "links": {},
+      "links": {
+        "trust": "https://trust.silktide.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -175495,22 +176168,29 @@
       "name": "Siteimprove",
       "slug": "siteimprove",
       "domain": "siteimprove.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.siteimprove.com/trust-center/",
+      "final_url": "https://www.siteimprove.com/trust-center/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://cloudsecurityalliance.org/star/registry/siteimprove",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: ISO 27001.",
       "list": "csa-star-registry",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "ISO 27001"
+      ],
+      "links": {
+        "trust": "https://www.siteimprove.com/trust-center/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -175518,22 +176198,31 @@
       "name": "ThoughtExchange",
       "slug": "thoughtexchange",
       "domain": "thoughtexchange.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://thoughtexchange.com/security/",
+      "final_url": "https://thoughtexchange.com/security/",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://cloudsecurityalliance.org/star/registry/thoughtexchange",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II, ISO 27001, ISO 27701.",
       "list": "csa-star-registry",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "ISO 27701"
+      ],
+      "links": {
+        "security": "https://thoughtexchange.com/security/"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 46,
+        "tier": "on-file",
+        "factors": {
+          "portal": 20,
+          "marks": 26
+        }
       }
     },
     {
@@ -177070,22 +177759,26 @@
       "name": "Timehop",
       "slug": "timehop",
       "domain": "timehop.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.timehop.com/security",
+      "final_url": "https://www.timehop.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_established_in_2011",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-software-companies-established-in-2011",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.timehop.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -177708,22 +178401,29 @@
       "name": "GoCanvas",
       "slug": "gocanvas",
       "domain": "gocanvas.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.gocanvas.com/legal/security",
+      "final_url": "https://www.gocanvas.com/legal/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Software_companies_established_in_2008",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file. Marks cited from public HTML: SOC 2 Type II.",
       "list": "wikipedia-software-companies-established-in-2008",
-      "certs": [],
-      "links": {},
+      "certs": [
+        "SOC 2 Type II"
+      ],
+      "links": {
+        "security": "https://www.gocanvas.com/legal/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 30,
+        "tier": "thin",
+        "factors": {
+          "portal": 20,
+          "marks": 10
+        }
       }
     },
     {
@@ -178420,22 +179120,26 @@
       "name": "Wyzant",
       "slug": "wyzant",
       "domain": "wyzant.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.wyzant.com/security",
+      "final_url": "https://www.wyzant.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 13,
       "source": "https://en.wikipedia.org/wiki/Category:Educational_technology_companies_of_the_United_States",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-educational-technology-companies-of-the-united-states",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.wyzant.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -179997,22 +180701,26 @@
       "name": "LINE MAN Wongnai",
       "slug": "line-man-wongnai",
       "domain": "wongnai.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://www.wongnai.com/security",
+      "final_url": "https://www.wongnai.com/security",
       "vendor": "unknown",
       "title": "",
       "probed": 23,
       "source": "https://en.wikipedia.org/wiki/Category:Technology_companies_of_Thailand",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-technology-companies-of-thailand",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://www.wongnai.com/security"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {
@@ -182233,22 +182941,26 @@
       "name": "SK Telecom",
       "slug": "sk-telecom",
       "domain": "sktelecom.com",
-      "found": false,
-      "trust_url": null,
-      "final_url": null,
+      "found": true,
+      "trust_url": "https://security.sktelecom.com",
+      "final_url": "https://security.sktelecom.com",
       "vendor": "unknown",
       "title": "",
       "probed": 18,
       "source": "https://en.wikipedia.org/wiki/Category:Telecommunications_companies_of_South_Korea",
-      "summary": "No public trust center found on the usual paths.",
+      "summary": "Official page on file.",
       "list": "wikipedia-telecommunications-companies-of-south-korea",
       "certs": [],
-      "links": {},
+      "links": {
+        "security": "https://security.sktelecom.com"
+      },
       "subprocessors": [],
       "disclosure": {
-        "score": 0,
-        "tier": "silent",
-        "factors": {}
+        "score": 20,
+        "tier": "thin",
+        "factors": {
+          "portal": 20
+        }
       }
     },
     {

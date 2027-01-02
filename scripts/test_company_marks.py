@@ -1470,12 +1470,20 @@ def main() -> int:
     check("<h1>Capacity</h1>" in cap_html, "capacity dossier is its own file")
     check("https://capacity.com/security/" in cap_html, "capacity dossier cites Official page")
     check("SOC 2 Type II" in cap_html, "capacity dossier prints SOC 2 Type II")
-    check(by_pub["ai-media"].get("found") is False, "ai-media Vanta portal is not Official page")
-    check((by_pub["ai-media"].get("certs") or []) == [], "ai-media knowledge-hub announcement stays open")
+    check(by_pub["ai-media"].get("found") is True, "ai-media Official page is on file")
+    check(
+        by_pub["ai-media"].get("trust_url") == "https://trust.ai-media.tv",
+        "ai-media Official page is the trust host",
+    )
+    check((by_pub["ai-media"].get("certs") or []) == [], "ai-media marks stay open")
     check(by_pub["summit"].get("found") is False, "summit homepage is not Official page")
     check(by_pub["enea"].get("found") is False, "enea Official page stays open")
-    check(by_pub["gmi-cloud"].get("found") is False, "gmi-cloud Official page stays open")
-    check((by_pub["gmi-cloud"].get("certs") or []) == [], "gmi-cloud about-page SOC 2 / ISO 27001 chips stay open")
+    check(by_pub["gmi-cloud"].get("found") is True, "gmi-cloud Official page is on file")
+    check(
+        by_pub["gmi-cloud"].get("trust_url") == "https://trust.gmicloud.ai",
+        "gmi-cloud Official page is the trust host",
+    )
+    check((by_pub["gmi-cloud"].get("certs") or []) == [], "gmi-cloud marks stay open")
     check("ISO 27701" not in (by_pub["teleport"].get("certs") or []), "teleport SafeBase JSON-LD ISO 27701 stays open")
     check("PCI DSS" not in (by_pub["teleport"].get("certs") or []), "teleport SafeBase JSON-LD PCI DSS stays open")
     check(

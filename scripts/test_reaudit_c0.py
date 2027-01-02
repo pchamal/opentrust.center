@@ -3935,8 +3935,15 @@ def test_live_ledger_when_present() -> None:
     check(pub_akai.get("found") is False, "akai Official page stays open")
     check(not (pub_akai.get("certs") or []), "akai marks stay open")
 
+    pub_airtame = by_pub["airtame"]
+    check(pub_airtame.get("found") is True, "airtame Official page is on file")
+    check(
+        pub_airtame.get("trust_url") == "https://trust.airtame.com",
+        "airtame Official page is the trust host",
+    )
+    check(not (pub_airtame.get("certs") or []), "airtame marks stay open")
+
     for slug in (
-        "airtame",
         "akeneo",
         "aixtron",
         "alarm-com",
@@ -4072,8 +4079,16 @@ def test_live_ledger_when_present() -> None:
     check(not pub_anc.get("founded_year"), "ancestry year stays open")
     check(not ((pub_anc.get("instruments") or {}).get("dpa") or {}).get("url"), "ancestry DPA stays open")
 
+    pub_amlogic = by_pub["amlogic"]
+    check(pub_amlogic.get("found") is True, "amlogic Official page is on file")
+    check(
+        pub_amlogic.get("trust_url") == "https://security.amlogic.com",
+        "amlogic Official page is the product security bulletin",
+    )
+    check(not (pub_amlogic.get("certs") or []), "amlogic marks stay open")
+
     for slug in batch_1029_pm:
-        if slug in {"amgen", "ancestry-com"}:
+        if slug in {"amgen", "ancestry-com", "amlogic"}:
             continue
         check(completeness(by_pub[slug]) == 0, f"{slug} Completeness stays 0")
         check(by_pub[slug].get("found") is False, f"{slug} Official page stays open")
@@ -4294,8 +4309,16 @@ def test_live_ledger_when_present() -> None:
         check(not by_pub[slug].get("founded_year"), f"{slug} year stays open")
         check(not ((by_pub[slug].get("instruments") or {}).get("dpa") or {}).get("url"), f"{slug} DPA stays open")
 
+    pub_arcee = by_pub["arcee-ai"]
+    check(pub_arcee.get("found") is True, "arcee-ai Official page is on file")
+    check(
+        pub_arcee.get("trust_url") == "https://trust.arcee.ai",
+        "arcee-ai Official page is the trust host",
+    )
+    check(not (pub_arcee.get("certs") or []), "arcee-ai marks stay open")
+
     for slug in batch_1102_am:
-        if slug in shipped_1102:
+        if slug in shipped_1102 or slug == "arcee-ai":
             continue
         check(completeness(by_pub[slug]) == 0, f"{slug} Completeness stays 0")
         check(by_pub[slug].get("found") is False, f"{slug} Official page stays open")
@@ -4480,8 +4503,16 @@ def test_live_ledger_when_present() -> None:
     )
     check("ISO 27001" in (pub_asustor.get("certs") or []), "asustor ISO 27001 is on file")
 
+    pub_asora = by_pub["asora"]
+    check(pub_asora.get("found") is True, "asora Official page is on file")
+    check(
+        pub_asora.get("trust_url") == "https://www.asora.com/trust-center",
+        "asora Official page is the trust center",
+    )
+    check(pub_asora.get("certs") == ["ISO 27001"], f"asora marks {pub_asora.get('certs')}")
+
     for slug in batch_1103_am:
-        if slug in shipped_1103 or slug == "asustor":
+        if slug in shipped_1103 or slug in {"asustor", "asora"}:
             continue
         check(completeness(by_pub[slug]) == 0, f"{slug} Completeness stays 0")
         check(by_pub[slug].get("found") is False, f"{slug} Official page stays open")
@@ -4751,8 +4782,16 @@ def test_live_ledger_when_present() -> None:
     )
     check(not (pub_belkin.get("certs") or []), "belkin marks stay open")
 
+    pub_bequiet = by_pub["be-quiet"]
+    check(pub_bequiet.get("found") is True, "be-quiet Official page is on file")
+    check(
+        pub_bequiet.get("trust_url") == "https://www.bequiet.com/en-us/pages/security",
+        "be-quiet Official page is the security report page",
+    )
+    check(not (pub_bequiet.get("certs") or []), "be-quiet marks stay open")
+
     for slug in batch_1105_pm:
-        if slug in shipped_1105_pm or slug == "belkin":
+        if slug in shipped_1105_pm or slug in {"belkin", "be-quiet"}:
             continue
         check(completeness(by_pub[slug]) == 0, f"{slug} Completeness stays 0")
         check(by_pub[slug].get("found") is False, f"{slug} Official page stays open")
@@ -5001,8 +5040,16 @@ def test_live_ledger_when_present() -> None:
         "boeing bounty stays",
     )
 
+    pub_bloomfire = by_pub["bloomfire"]
+    check(pub_bloomfire.get("found") is True, "bloomfire Official page is on file")
+    check(
+        pub_bloomfire.get("trust_url") == "https://bloomfire.com/trust-center/",
+        "bloomfire Official page is the trust center",
+    )
+    check(not (pub_bloomfire.get("certs") or []), "bloomfire marks stay open")
+
     for slug in batch_1109_am:
-        if slug in shipped_1109_am:
+        if slug in shipped_1109_am or slug == "bloomfire":
             continue
         check(completeness(by_pub[slug]) == 0, f"{slug} Completeness stays 0")
         check(by_pub[slug].get("found") is False, f"{slug} Official page stays open")
